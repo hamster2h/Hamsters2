@@ -207,15 +207,6 @@
             "[+2 Culture] from every [Temple] <in cities with at least [5] [Followers of this Religion]>"
         ]
     },
-	{
-        "name": "Multiculturalism",
-        "type": "Follower",
-        "uniques": [
-			"[-1 Happiness, -1 Science, -1 Culture, -1 Gold, -1 Production] per [4] population [in cities following this religion]",
-			"[+300]% growth [in cities following this religion]",
-			"[-90]% weight to this choice for AI decisions"
-        ]
-    },
     {
         "name": "Divine inspiration",
         "type": "Follower",
@@ -253,6 +244,15 @@
         "uniques": [
 			"[+2 Culture] [in cities following this religion]",
             "[+3 Faith] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>"
+        ]
+    },
+	{
+        "name": "Multiculturalism",
+        "type": "Follower",
+        "uniques": [
+			"[-1 Happiness, -1 Science, -1 Culture, -1 Gold, -1 Production] per [4] population [in cities following this religion]",
+			"[+300]% growth [in cities following this religion]",
+			"[-200]% weight to this choice for AI decisions"
         ]
     },
     {
