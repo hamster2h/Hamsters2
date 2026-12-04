@@ -2810,7 +2810,7 @@
 		"uniques": [
 			"Comment [Modern Perk]",
 			"[+1 Production] from [Luxury resource] tiles [in all cities]",
-			"[+3 Science, +1 Gold] from [Industry] tiles [in all cities]",
+			"[+3 Production, +3 Science, +1 Gold] from [Industry] tiles [in all cities]",
 			"Only available <starting from the [Modern era]>",
 			"Consumes [1] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
