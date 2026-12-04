@@ -1787,7 +1787,7 @@
 	},
 	{
 		"name": "Workshop",
-		"production": 2,
+		"production": 4,
 		"maintenance": 2,
 		"specialistSlots": {
 			"Engineer": 1
