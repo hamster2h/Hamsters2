@@ -57,9 +57,9 @@
             {
                 "name": "Monarchy",
                 "uniques": [
+					"All newly-trained [Worker] units [in all cities] receive the [Altitude Training I] promotion",
                     "[+2 Gold, +1 Happiness] per [4] population [in capital]",
-					"[+15]% [Faith] [in cities following our religion]",
-					"All newly-trained [Worker] units [in all cities] receive the [Altitude Training I] promotion"
+					"[+15]% [Faith] [in cities following our religion]"
                 ],
                 "requires": ["Legalism"],
                 "row": 2,
