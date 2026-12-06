@@ -58,7 +58,8 @@
                 "name": "Monarchy",
                 "uniques": [
                     "[+2 Gold, +1 Happiness] per [4] population [in capital]",
-					"[+15]% [Faith] [in cities following our religion]"
+					"[+15]% [Faith] [in cities following our religion]",
+					"All newly-trained [Worker] units [in all cities] receive the [Altitude Training I] promotion"
                 ],
                 "requires": ["Legalism"],
                 "row": 2,
@@ -68,9 +69,8 @@
                 "name": "Tradition Complete",
                 "uniques": [
 					"[+25]% [Culture] [in all cities]",
-					"[+1 Food] from [Snow] tiles [in all cities]",
-					"[+1 Production] from [Tundra] tiles [in all cities]",
-					"All newly-trained [Worker] units [in all cities] receive the [Altitude Training I] promotion",
+					"[+1 Food, +1 Science] from [Snow] tiles [in all cities]",
+					"[+1 Production, +1 Science] from [Tundra] tiles [in all cities]",
 					"[+100]% Strength for cities <with a garrison>",
                     "Get the leader title of [Lord [leaderName]]"
                 ]
