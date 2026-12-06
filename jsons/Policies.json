@@ -46,8 +46,9 @@
             {
                 "name": "Landed Elite",
                 "uniques": [
+					"[+2 Production, +1 Food] from [Fort] tiles [in all cities]",
 					"[+25]% [Food] from every [Palace]",
-					"[+2 Food] from every [Palace]"
+					"[+4 Food] from every [Palace]"
                 ],
                 "requires": ["Legalism"],
                 "row": 2,
