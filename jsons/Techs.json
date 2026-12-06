@@ -419,7 +419,7 @@
 	{
 		"columnNumber": 10,
 		"era": "Industrial era",
-		"techCost": 2875,
+		"techCost": 3306,
 		"buildingCost": 440,
 		"wonderCost": 1125,
 		"techs": [
@@ -498,7 +498,7 @@
 	{
 		"columnNumber": 12,
 		"era": "Modern era",
-		"techCost": 8280,
+		"techCost": 9108,
 		"buildingCost": 600,
 		"wonderCost": 1875,
 		"techs": [
@@ -550,7 +550,7 @@
 	{
 		"columnNumber": 13,
 		"era": "Atomic era",
-		"techCost": 13000,
+		"techCost": 14300,
 		"buildingCost": 780,
 		"wonderCost": 2040,
 		"techs": [
@@ -606,7 +606,7 @@
 	{
 		"columnNumber": 14,
 		"era": "Atomic era",
-		"techCost": 15250,
+		"techCost": 16775,
 		"buildingCost": 780,
 		"wonderCost": 2220,
 		"techs": [
@@ -651,7 +651,7 @@
 	{
 		"columnNumber": 15,
 		"era": "Information era",
-		"techCost": 20000,
+		"techCost": 24000,
 		"buildingCost": 1050,
 		"wonderCost": 2565,
 		"techs": [
@@ -716,7 +716,7 @@
 	{
 		"columnNumber": 16,
 		"era": "Information era",
-		"techCost": 23000,
+		"techCost": 30360,
 		"buildingCost": 1190,
 		"wonderCost": 2835,
 		"techs": [
