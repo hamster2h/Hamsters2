@@ -1563,7 +1563,7 @@
 		"strength": 1000,
 		"rangedStrength": 1000,
 		"range": 40,
-		"cost": 3600000,
+		"cost": 1800000,
 		"requiredTech": "Particle Physics",
 		"uniques": [
 			"Space",
