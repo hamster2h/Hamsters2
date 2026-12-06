@@ -803,7 +803,6 @@
 			"Cannot be built on [Mountain] tiles",
 			"[+1 Production] from [Snow] tiles <after discovering [Metal Casting]>",
 			"[+1 Food] from [Tundra] tiles <after discovering [Metal Casting]>",
-			"[+1 Gold] from [Desert] tiles <after discovering [Metal Casting]>",
 			"[+1 Production, +1 Gold] <within [2] tiles of a [Water Tower]>",
 			"[+1 Production, +1 Gold] <within [2] tiles of a [Water Tower]> <after adopting [Safety Checks]>",
 			"[+1 Production, +1 Gold] <within [2] tiles of a [Water Tower]> <if [Engineering Corporation] is constructed>",
