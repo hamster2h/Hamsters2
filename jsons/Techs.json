@@ -897,7 +897,7 @@
 	{
 		"columnNumber": 20,
 		"era": "Beyond the Future",
-		"techCost": 112000,
+		"techCost": 140000,
 		"buildingCost": 3000,
 		"wonderCost": 6000,
 		"techs": [
