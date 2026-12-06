@@ -157,6 +157,20 @@ ResourceIcons/Defense Force Stock
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/EP-Early SSKE
+  rotate: false
+  xy: 212, 1636
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+BuildingIcons/EP-Maglev Trains
+  rotate: false
+  xy: 212, 1636
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 BuildingIcons/EP-Advanced Machinery
   rotate: false
   xy: 212, 1636
