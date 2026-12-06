@@ -3064,6 +3064,19 @@
 		]
 	},
 	{
+		"name": "EP-Civil Planning",
+		"isNationalWonder": true,
+		"cost": 1,
+		"uniques": [
+			"Comment [Industrial Perk]",
+			"[+15]% growth [in all cities]",
+			"[+6 Production] [in all cities]",
+			"Only available <starting from the [Industrial era]>",
+			"Consumes [1] [Engineer Perk]",
+			"[-2 Culture] [in this city] <after adopting [Constitution]>"
+		]
+	},
+	{
 		"name": "EP-Early Vehicles",
 		"isNationalWonder": true,
 		"cost": 1,
@@ -3103,19 +3116,7 @@
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
-	{
-		"name": "EP-Civil Planning",
-		"isNationalWonder": true,
-		"cost": 1,
-		"uniques": [
-			"Comment [Atomic Perk]",
-			"[+15]% growth [in all cities]",
-			"[+6 Production] [in all cities]",
-			"Only available <starting from the [Atomic era]>",
-			"Consumes [1] [Engineer Perk]",
-			"[-2 Culture] [in this city] <after adopting [Constitution]>"
-		]
-	},
+	
 	{
 		"name": "EP-Advanced Machinery",
 		"isNationalWonder": true,
@@ -3168,6 +3169,18 @@
 			"[+10]% [Gold] [in all cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Engineer Perk]",
+			"[-2 Culture] [in this city] <after adopting [Constitution]>"
+		]
+	},
+	{
+		"name": "EP-Maglev Trains",
+		"isNationalWonder": true,
+		"cost": 1,
+		"uniques": [
+			"Comment [Beyond the Future Perk]",
+			"[+2 Gold, +2 Production] from [Railroad] tiles [in all cities]",
+			"Only available <starting from the [Beyond the Future]>",
+			"Consumes [1] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
