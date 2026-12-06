@@ -3116,7 +3116,19 @@
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
-	
+	{
+		"name": "EP-Early SSKE",
+		"isNationalWonder": true,
+		"cost": 1,
+		"uniques": [
+			"Comment [Atomic Perk]",
+			"[2] free [SSKE Strike] units appear",
+			"Gain a free [Spaceship Factory] [in all cities]",
+			"Only available <starting from the [Atomic era]>",
+			"Consumes [2] [Engineer Perk]",
+			"[-2 Culture] [in this city] <after adopting [Constitution]>"
+		]
+	},
 	{
 		"name": "EP-Advanced Machinery",
 		"isNationalWonder": true,
