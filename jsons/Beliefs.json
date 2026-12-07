@@ -332,6 +332,13 @@
             "May buy [{pre-[Industrial era]} {Military} {Land}] units with [Faith] for [1] times their normal Production cost <in [in cities following this religion] cities>"
         ]
     },
+	{
+        "name": "Indulgences",
+        "type": "Follower",
+        "uniques": [
+            "[+1 Food, +1 Culture, +1 Production, +1 Gold, +1 Faith] [in cities following this religion]"
+        ]
+    },
     {
         "name": "Liturgical Drama",
         "type": "Follower",
@@ -510,6 +517,21 @@
 
     ////////////////////////////////////// Enhancer beliefs ///////////////////////////////////////
 
+	{
+        "name": "Apostolic Palace",
+        "type": "Enhancer",
+        "uniques": [
+            "[+5 Gold, +5 Culture, +5 Faith] from every [Palace]"
+        ]
+    },
+	{
+        "name": "City of God",
+        "type": "Enhancer",
+        "uniques": [
+            "[+4 Faith, +2 Science] from every [Holy site]",
+            "Free [Great Prophet] appears"
+        ]
+    },
     {
         "name": "Defender of the Faith",
         "type": "Enhancer",
@@ -625,6 +647,13 @@
         "type": "Enhancer",
         "uniques": [
             "[+1 Faith, +1 Production, +1 Science] from every [National Wonder]"
+        ]
+    },
+	{
+        "name": "Underground Sect",
+        "type": "Enhancer",
+        "uniques": [
+            "[+1 Science] from every [4] global followers [in all cities]"
         ]
     },
 	{
