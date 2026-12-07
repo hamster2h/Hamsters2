@@ -691,7 +691,7 @@
                 "uniques": [
 					"Comment [Enables construction of Concentration Camps]",
                     "[+100]% [Strategic] resource production",
-                    "[+2] Movement <for [Great General] units>"
+                    "[+25]% Strength <for [Submarine] units>"
                 ],
                 "requires": ["Populism", "Militarism"],
                 "row": 2,
@@ -712,8 +712,8 @@
             {
                 "name": "Total War",
                 "uniques": [
+					"[+25]% [Science] [in all cities] <when at war>",
                     "[+25]% Production when constructing [Military] units [in all cities]",
-                    "New [Military] units start with [15] XP [in all cities]",
 					"[+25]% Strength <for [All] units>"
                 ],
                 "requires": ["Police State", "Fascism"],
@@ -724,7 +724,6 @@
                 "name": "Autocracy Complete",
                 "uniques": [
 					"All newly-trained [Gunpowder] units [in all cities] receive the [Charge] promotion",
-					"[+25]% Production when constructing [Submarine] units [in all cities]",
 					"[-20]% enemy spy effectiveness [in all cities]",
 					"[+3 Production] from every [Engineer]",
 					"[+6 Culture] from every [Artist]",
@@ -744,7 +743,6 @@
             "Scientific": 5
         },
         "uniques": [
-			"[+4 Production] from every [Prophet]",
 			"Comment [Battleships and Missile Cruisers can carry more Missiles]",
 			"All newly-trained [Fighter] units [in all cities] receive the [Sortie] promotion",
             "Only available <before adopting [Autocracy]>"
@@ -764,7 +762,8 @@
                 "name": "Planned Economy",
                 "uniques": [
                     "[+25]% [Production] from every [Factory]",
-                    "[+50]% Production when constructing [Factory] buildings [in all cities]"
+                    "[+50]% Production when constructing [Factory] buildings [in all cities]",
+					"[+4 Production] from every [Prophet]"
                 ],
                 "row": 1,
                 "column": 3
