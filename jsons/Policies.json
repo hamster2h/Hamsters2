@@ -660,7 +660,7 @@
         },
         "uniques": [
 			"[+4 Faith] from every [Prophet]",
-            "[-33]% maintenance costs <for [Military] units>",
+            "May buy [Great Engineer] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500])",
             "Upon capturing a city, receive [20] times its [Culture] production as [Culture] immediately",
             "Only available <before adopting [Freedom]>",
             "Only available <before adopting [Order]>"
@@ -671,7 +671,7 @@
                 "uniques": [
 					"[+25]% Production when constructing [Military] units [in all cities]",
 					"[+10]% Strength <for [Wounded] units>",
-					"Provides [1] [Engineer Perk]"
+					"May buy [Great Artist] units for [2000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500])"
 				],
                 "row": 1,
                 "column": 2
@@ -725,6 +725,7 @@
                 "uniques": [
 					"All newly-trained [Gunpowder] units [in all cities] receive the [Charge] promotion",
 					"[+25]% Production when constructing [Submarine] units [in all cities]",
+					"[-20]% enemy spy effectiveness [in all cities]",
 					"[+3 Production] from every [Engineer]",
 					"[+6 Culture] from every [Artist]",
                     "Get the leader title of [[leaderName] the Terrible]"
