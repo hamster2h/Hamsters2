@@ -187,7 +187,7 @@
                 "uniques": [
                     "[+25]% Strength <for [All] units> <when adjacent to a [Military] unit>",
 					"[+2 Production, +2 Science, +2 Culture] [in all cities]",
-					"[+2 Happiness] [in all cities] <when at war>"
+					"[+1 Science] per [4] population [in all cities]"
 				],
                 "row": 1,
                 "column": 4
@@ -228,7 +228,7 @@
                 "name": "Honor Complete",
                 "uniques": [
 					"Earn [50]% of killed [Military] unit's [Cost] as [Gold]",
-					"[+1 Happiness] per [6] population [in all cities] <when at war>",
+					"[+1 Happiness] per [3] population [in all cities] <when at war>",
 					"May buy [Great General] units for [2000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500])",
 					"Get the leader title of [[leaderName] the Great]"
                 ]
