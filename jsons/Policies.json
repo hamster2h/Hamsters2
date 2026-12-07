@@ -246,14 +246,13 @@
         },
         "uniques": [
 			"[+1 Culture, +2 Faith] [in all cities]",
-            "[+100]% Production when constructing [Shrine] buildings [in all cities]",
-			"[+100]% Production when constructing [Temple] buildings [in all cities]"
+			"[+100]% Production when constructing [Temple] buildings [in all cities]",
+			"May choose [1] additional belief(s) of any type when [founding] a religion"
         ],
         "policies": [
             {
                 "name": "Organized Religion",
                 "uniques": [
-					"May choose [1] additional belief(s) of any type when [enhancing] a religion",
                     "[+1 Faith, +1 Happiness, +2 Culture] from every [Shrine]",
                     "[+1 Faith, +1 Happiness, +2 Culture] from every [Temple]"
                 ],
