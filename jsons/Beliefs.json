@@ -231,7 +231,7 @@
         "name": "Ritual Sacrifice",
         "type": "Pantheon",
         "uniques": [
-			"[+1 Happiness] from [Padture] tiles [in cities following this religion]",
+			"[+1 Happiness] from [Pasture] tiles [in cities following this religion]",
 			"[+1 Happiness] from [Camp] tiles [in cities following this religion]"
         ]
     },
