@@ -309,6 +309,14 @@
 			"[+1 Science, +2 Faith] from every [Wonder]"
         ]
     },
+	{
+        "name": "Epicureanism",
+        "type": "Follower",
+        "uniques": [
+            "[+1 Faith] from all [Happiness] buildings",
+            "[+3 Happiness] from [Landmark] tiles [in cities following this religion]"
+        ]
+    },
     {
         "name": "Feed the World",
         "type": "Follower",
@@ -322,6 +330,14 @@
         "type": "Follower",
         "uniques": [
             "[+6 Production] [in cities following this religion] <in cities with at least [1] [Specialists]>"
+        ]
+    },
+	{
+        "name": "Holy Guidance",
+        "type": "Follower",
+        "uniques": [
+            "[+25]% Production when constructing [All] wonders [in holy cities]",
+            "[+3 Culture] from [Holy site] tiles [in cities following this religion]"
         ]
     },
     {
@@ -405,11 +421,35 @@
             "[+1]% [Production] from every follower, up to [15]%"
         ]
     },
+	{
+        "name": "Sacred Mathematics",
+        "type": "Follower",
+        "uniques": [
+            "[+1]% [Science] from every follower, up to [15]%",
+            "[+3 Faith] from [Academy] tiles [in all cities]"
+        ]
+    },
+	{
+        "name": "Stoicism",
+        "type": "Follower",
+        "uniques": [
+            "New [Military] units start with [15] XP [in cities following this religion]",
+            "[+1 Faith] from every [Barracks]"
+        ]
+    },
     {
         "name": "Swords into Ploughshares",
         "type": "Follower",
         "uniques": [
             "[+10]% growth [in cities following this religion] <when not at war>"
+        ]
+    },
+	{
+        "name": "Virtues and Discipline",
+        "type": "Follower",
+        "uniques": [
+            "[+1]% [Culture] from every follower, up to [25]%",
+            "[+3 Production] from [Landmark] tiles [in all cities]"
         ]
     },
 ///////////////////////////////////////// Founder beliefs //////////////////////////////////////////
@@ -559,6 +599,14 @@
         "uniques": [
 			"[+4 Food, +4 Production, +4 Culture] [in capital]"
 		]
+    },
+	{
+        "name": "Heretic's Tax",
+        "type": "Enhancer",
+        "uniques": [
+            "[+10 Gold, -2 Happiness] <in [Annexed] cities>",
+			"[+5 Gold, -1 Happiness] <in [Puppeted] cities>"
+        ]
     },
     {
         "name": "Holy Order",
