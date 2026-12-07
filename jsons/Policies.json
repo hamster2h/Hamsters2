@@ -660,8 +660,8 @@
         },
         "uniques": [
 			"[+4 Faith] from every [Prophet]",
-            "May buy [Great Engineer] units for [1000] [Faith] [in all cities] at an increasing price ([500])",
             "Upon capturing a city, receive [20] times its [Culture] production as [Culture] immediately",
+			"May buy [Great Engineer] units for [1000] [Faith] [in all cities] at an increasing price ([500])",
             "Only available <before adopting [Freedom]>",
             "Only available <before adopting [Order]>"
         ],
