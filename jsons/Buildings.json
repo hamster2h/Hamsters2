@@ -2321,9 +2321,7 @@
 		"happiness": 2,
 		"maintenance": 5,
 		"percentStatBonus": {
-			"science": 10,
 			"production": 25,
-			"culture": 10,
 			"gold": 25
 		},
 		"uniques": [
