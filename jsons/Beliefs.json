@@ -1,4 +1,11 @@
 [
+	{
+        "name": "Altars of Worship",
+        "type": "Pantheon",
+        "uniques": [
+			"[+25]% Production when constructing [All] wonders [in cities following this religion]"
+		]
+    },
     {
         "name": "Ancestor Worship",
         "type": "Pantheon",
@@ -22,6 +29,23 @@
             "[+2 Faith, +1 Happiness] from [Desert] tiles [in cities following this religion]"
         ]
     },
+	{
+        "name": "Divine Judgement",
+        "type": "Pantheon",
+        "uniques": [
+            "[+2 Faith] from every [Barracks]",
+            "[+2 Faith] from every [Courthouse]",
+            "[+3 Happiness] from every [Palace]"
+        ]
+    },
+	{
+        "name": "Earth Mother",
+        "type": "Pantheon",
+        "uniques": [
+			"[+2 Faith] from [Iron] tiles [in cities following this religion]",
+			"[+1 Production, +2 Faith] from [Wine] tiles [in cities following this religion]"
+        ]
+    },
     {
         "name": "Faith Healers",
         "type": "Pantheon",
@@ -36,6 +60,13 @@
         "uniques": [
             "[+25]% growth [in cities following this religion]"
         ]
+    },
+	{
+        "name": "God-King",
+        "type": "Pantheon",
+        "uniques": [
+			"[+1 Production, +1 Food, +1 Culture, +1 Faith, +1 Science, +1 Gold, +1 Happiness] [in cities following this religion]"
+		]
     },
     {
         "name": "God of Craftsmen",
@@ -97,12 +128,28 @@
             "[+100]% Strength for cities"
         ]
     },
+	{
+        "name": "Goddess of the Fields",
+        "type": "Pantheon",
+        "uniques": [
+			"[+2 Faith] from [Plantation] tiles [in cities following this religion]",
+			"[+1 Faith, +1 Culture] from [Farm] tiles [in cities following this religion]"
+        ]
+    },
     {
         "name": "Goddess of the Hunt",
         "type": "Pantheon",
         "uniques": [
 			"[+3 Food, +1 Faith] from [Camp] tiles [in cities following this religion]",
 			"New [Military] units start with [15] XP [in cities following this religion]"
+        ]
+    },
+	{
+        "name": "Harvest Festival",
+        "type": "Pantheon",
+        "uniques": [
+			"[+1 Food] from [Farm] tiles [in cities following this religion]",
+			"[+1 Food, +1 Faith] from [Wheat] tiles [in cities following this religion]"
         ]
     },
     {
@@ -118,7 +165,14 @@
         "type": "Pantheon",
         "uniques": [
 			"Free Technology <upon constructing [World Wonder] [in cities following this religion]>",
-			"[-25]% Production when constructing [All] wonders [in all cities]"
+			"[-25]% Production when constructing [All] wonders [in cities following this religion]"
+        ]
+    },
+	{
+        "name": "Mystic Rituals",
+        "type": "Pantheon",
+        "uniques": [
+            "[+10]% [Culture] [in cities following this religion]"
         ]
     },
     {
