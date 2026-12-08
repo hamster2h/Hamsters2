@@ -96,7 +96,7 @@
                 "name": "Republic",
                 "uniques": [
 					"[+100]% Production when constructing [Settler] units [in all cities]",
-					"Each city founded increases culture cost of policies [15]% less than normal"
+					"[+4 Culture] [in all cities]"
                 ],
                 "row": 1,
                 "column": 1
