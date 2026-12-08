@@ -272,9 +272,9 @@
             {
                 "name": "Theocracy",
                 "uniques": [
-					"[+1 Faith] from all [Faith] buildings",
 					"[+10]% [Gold] from every [Grand Temple]",
-					"All newly-trained [Military] units [in all cities] receive the [Besiege] promotion"
+					"All newly-trained [Military] units [in all cities] receive the [Besiege] promotion",
+					"May choose [1] additional belief(s) of any type when [enhancing] a religion"
 				],
                 "requires": ["Organized Religion"],
                 "row": 2,
