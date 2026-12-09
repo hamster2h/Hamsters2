@@ -620,7 +620,7 @@
         "name": "Itinerant Preachers",
         "type": "Enhancer",
         "uniques": [
-            "Religion naturally spreads to cities [+5] tiles away"
+            "[+1 Faith, +1 Science] from all [Faith] buildings"
         ]
     },
 	{
