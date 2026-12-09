@@ -620,7 +620,8 @@
         "name": "Itinerant Preachers",
         "type": "Enhancer",
         "uniques": [
-            "[+1 Faith, +1 Science] from all [Faith] buildings"
+            "[+1 Faith, +1 Culture] from [Road] tiles [in cities following this religion]",
+			"[+2 Faith, +2 Culture] from [Railroad] tiles [in cities following this religion]"
         ]
     },
 	{
