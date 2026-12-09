@@ -37,6 +37,8 @@
 		"Science gained from research agreements [+36]% <during the [Atomic era]>",
 		"Science gained from research agreements [+25]% <during the [Information era]>",
 		"Science gained from research agreements [+16]% <during the [Future era]>",
+
+		"Religion naturally spreads to cities [+5] tiles away",
 		
         //"[+1 Gold] per every [500] [Gold] <after discovering [Banking]>",
         //"[+1 Gold] per every [1000] [Gold] <after discovering [Economics]>",
