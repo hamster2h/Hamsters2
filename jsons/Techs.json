@@ -327,7 +327,7 @@
 	{
 		"columnNumber": 8,
 		"era": "Renaissance era",
-		"techCost": 1870,
+		"techCost": 2057,
 		"buildingCost": 300,
 		"wonderCost": 625,
 		"techs": [
@@ -369,7 +369,7 @@
 	{
 		"columnNumber": 9,
 		"era": "Industrial era",
-		"techCost": 2760,
+		"techCost": 4036,
 		"buildingCost": 385,
 		"wonderCost": 940,
 		"techs": [
@@ -419,7 +419,7 @@
 	{
 		"columnNumber": 10,
 		"era": "Industrial era",
-		"techCost": 3306,
+		"techCost": 6636,
 		"buildingCost": 440,
 		"wonderCost": 1125,
 		"techs": [
@@ -455,7 +455,7 @@
 	{
 		"columnNumber": 11,
 		"era": "Modern era",
-		"techCost": 7680,
+		"techCost": 9216,
 		"buildingCost": 600,
 		"wonderCost": 1590,
 		"techs": [
@@ -498,7 +498,7 @@
 	{
 		"columnNumber": 12,
 		"era": "Modern era",
-		"techCost": 9108,
+		"techCost": 12020,
 		"buildingCost": 600,
 		"wonderCost": 1875,
 		"techs": [
@@ -550,7 +550,7 @@
 	{
 		"columnNumber": 13,
 		"era": "Atomic era",
-		"techCost": 14300,
+		"techCost": 16300,
 		"buildingCost": 780,
 		"wonderCost": 2040,
 		"techs": [
@@ -606,7 +606,7 @@
 	{
 		"columnNumber": 14,
 		"era": "Atomic era",
-		"techCost": 16775,
+		"techCost": 20775,
 		"buildingCost": 780,
 		"wonderCost": 2220,
 		"techs": [
@@ -651,7 +651,7 @@
 	{
 		"columnNumber": 15,
 		"era": "Information era",
-		"techCost": 24000,
+		"techCost": 28000,
 		"buildingCost": 1050,
 		"wonderCost": 2565,
 		"techs": [
@@ -716,7 +716,7 @@
 	{
 		"columnNumber": 16,
 		"era": "Information era",
-		"techCost": 30360,
+		"techCost": 40360,
 		"buildingCost": 1190,
 		"wonderCost": 2835,
 		"techs": [
@@ -771,7 +771,7 @@
 	{
 		"columnNumber": 17,
 		"era": "Future era",
-		"techCost": 40500,
+		"techCost": 60500,
 		"buildingCost": 1500,
 		"wonderCost": 3030,
 		"techs": [
@@ -817,7 +817,7 @@
 	{
 		"columnNumber": 18,
 		"era": "Future era",
-		"techCost": 60750,
+		"techCost": 80750,
 		"buildingCost": 1680,
 		"wonderCost": 3540,
 		"techs": [
@@ -870,7 +870,7 @@
 	{
 		"columnNumber": 19,
 		"era": "Beyond the Future",
-		"techCost": 81000,
+		"techCost": 101000,
 		"buildingCost": 3000,
 		"wonderCost": 6000,
 		"techs": [
@@ -897,7 +897,7 @@
 	{
 		"columnNumber": 20,
 		"era": "Beyond the Future",
-		"techCost": 140000,
+		"techCost": 200000,
 		"buildingCost": 3000,
 		"wonderCost": 6000,
 		"techs": [
