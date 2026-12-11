@@ -3298,19 +3298,10 @@
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
-	{
-		"name": "EP-Space Industry",
-		"isNationalWonder": true,
-		"cost": 1,
-		"uniques": [
-			"Comment [Atomic Perk]",
-			"Comment [Enables construction of [Spaceship Factories]]",
-			"[4] free [SSKE Strike] units appear",
-			"Only available <starting from the [Atomic era]>",
-			"Consumes [2] [Engineer Perk]",
-			"[-2 Culture] [in this city] <after adopting [Constitution]>"
-		]
-	},
+
+
+
+	
 	{
 		"name": "EP-Advanced Machinery",
 		"isNationalWonder": true,
@@ -3826,6 +3817,20 @@
 			"All newly-trained [Big Missile] units [in all cities] receive the [Energy Weapons] promotion",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [General Perk]",
+			"[-2 Culture] [in this city] <after adopting [Constitution]>"
+		]
+	},
+	{
+		"name": "ESP-Space Industry",
+		"isNationalWonder": true,
+		"cost": 1,
+		"uniques": [
+			"Comment [Atomic Perk]",
+			"Comment [Enables construction of [Spaceship Factories]]",
+			"[4] free [SSKE Strike] units appear",
+			"Only available <starting from the [Atomic era]>",
+			"Consumes [2] [Engineer Perk]",
+			"Consumes [2] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
