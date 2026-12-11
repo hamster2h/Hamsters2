@@ -1453,6 +1453,7 @@
 		"uniques": [
 			"Space",
 			"Consumes [6] [Power]",
+			"Comment [Enables purchase of SSKE and World Enders]",
 			"Only available <if [EP-Space Industry] is constructed>"
 		]
 	},
