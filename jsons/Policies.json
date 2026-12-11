@@ -148,6 +148,13 @@
 					"[+2 Culture] from [All] tiles without [Improvement] [in all cities]",
 					"[+1] Range <for [Archery] units>",
 					"[+1] Range <for [Ranged Gunpowder] units>",
+					"Comment [+1 Range for Mounted Archers]",
+					"[+1] Range <for [Chariot Archer] units> <hidden from users>",
+					"[+1] Range <for [War Chariot] units> <hidden from users>",
+					"[+1] Range <for [Horse Archer] units> <hidden from users>",
+					"[+1] Range <for [War Elephant] units> <hidden from users>",
+					"[+1] Range <for [Camel Archer] units> <hidden from users>",
+					"[+1] Range <for [Keshik] units> <hidden from users>",
 					"[+1] Range <for [Siege] units>",
                     "Get the leader title of [Consul [leaderName]]"
                 ]
