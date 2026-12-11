@@ -108,6 +108,18 @@
 		]
 	},
 	{
+		"name": "Royal Library",
+		"uniqueTo": "Assyria",
+		"replaces": "Library",
+		"culture": 2,
+		"maintenance": 2,
+		"requiredTech": "Writing",
+		"uniques": [
+			"[+1 Science] per [1] population [in this city]",
+			"New [Military] units start with [15] XP [in this city]"
+		]
+	},
+	{
 		"name": "Wat",
 		"uniqueTo": "Siam",
 		"science": 2,
@@ -280,18 +292,6 @@
 			"Gain [20] [Faith] <upon discovering [Classical era] technology> <(modified by game speed)>",
 			"Gain [21] [Faith] <upon discovering [Medieval era] technology> <(modified by game speed)>",
 			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Royal Library",
-		"uniqueTo": "Assyria",
-		"replaces": "Library",
-		"culture": 2,
-		"maintenance": 2,
-		"requiredTech": "Writing",
-		"uniques": [
-			"[+1 Science] per [1] population [in this city]",
-			"New [Military] units start with [15] XP [in this city]"
 		]
 	},
 	{
@@ -2178,68 +2178,6 @@
 			"[+2 Production] from [Industrial Complex] tiles [in this city]"
 		]
     },
-	{
-        "name": "Arboretium",
-        "cost": 150,
-        "science": 3,
-        "happiness": 2,
-        "maintenance": 3,
-        "specialistSlots": {
-			"Scientist": 1
-		},
-        "requiredTech": "Biology",
-		"requiredBuilding": "Small Park",
-        "uniques": [
-			"[+1 Science] from [Forest] tiles [in this city]"
-		]
-    },
-	{
-        "name": "Fruiticetium",
-        "cost": 150,
-        "science": 3,
-        "happiness": 2,
-        "maintenance": 3,
-        "specialistSlots": {
-			"Scientist": 1
-		},
-		"requiredTech": "Biology",
-		"requiredBuilding": "Small Park",
-        "uniques": [
-			"[+2 Happiness] from [Citrus] tiles [in this city]"
-		]
-    },
-    {
-        "name": "Fungarium",
-        "cost": 150,
-        "science": 3,
-        "maintenance": 3,
-        "specialistSlots": {
-			"Scientist": 1
-		},
-        "requiredTech": "Biology"
-    },
-    {
-        "name": "Herbarium",
-        "cost": 150,
-        "science": 2,
-        "maintenance": 2,
-        "specialistSlots": {
-			"Scientist": 1
-		},
-        "requiredTech": "Printing Press",
-		"uniques": [
-			"[+1 Science] from [Forest] tiles [in this city]",
-			"[+1 Science] from [Jungle] tiles [in this city]"
-		]
-    },
-	{
-        "name": "Planetarium",
-        "cost": 300,
-        "science": 2,
-        "happiness": 2,
-        "maintenance": 2,
-        "requiredTech": "Astronomy"
-    },
     {
         "name": "Small Park",
         "cost": 50,
@@ -2331,6 +2269,91 @@
 		]
 	},
 	{
+        "name": "Arboretium",
+        "cost": 150,
+        "science": 3,
+        "happiness": 2,
+        "maintenance": 3,
+        "specialistSlots": {
+			"Scientist": 1
+		},
+        "requiredTech": "Biology",
+		"requiredBuilding": "Small Park",
+        "uniques": [
+			"[+1 Science] from [Forest] tiles [in this city]"
+		]
+    },
+	{
+        "name": "Fruiticetium",
+        "cost": 150,
+        "science": 3,
+        "happiness": 2,
+        "maintenance": 3,
+        "specialistSlots": {
+			"Scientist": 1
+		},
+		"requiredTech": "Biology",
+		"requiredBuilding": "Small Park",
+        "uniques": [
+			"[+2 Happiness] from [Citrus] tiles [in this city]"
+		]
+    },
+    {
+        "name": "Fungarium",
+        "cost": 150,
+        "science": 3,
+        "maintenance": 3,
+        "specialistSlots": {
+			"Scientist": 1
+		},
+        "requiredTech": "Biology"
+    },
+    {
+        "name": "Herbarium",
+        "cost": 150,
+        "science": 2,
+        "maintenance": 2,
+        "specialistSlots": {
+			"Scientist": 1
+		},
+        "requiredTech": "Printing Press",
+		"uniques": [
+			"[+1 Science] from [Forest] tiles [in this city]",
+			"[+1 Science] from [Jungle] tiles [in this city]"
+		]
+    },
+	{
+        "name": "Planetarium",
+        "cost": 300,
+        "science": 2,
+        "happiness": 2,
+        "maintenance": 2,
+        "requiredTech": "Astronomy"
+    },
+	{
+		"name": "Library",
+		"maintenance": 1,
+		"requiredTech": "Writing",
+		"uniques": [
+			"[+1 Science] per [2] population [in this city]"
+		]
+	},
+	{
+		"name": "University",
+		"maintenance": 2,
+		"percentStatBonus": {
+			"science": 33
+		},
+		"specialistSlots": {
+			"Scientist": 2
+		},
+		"requiredTech": "Education",
+		"requiredBuilding": "Library",
+		"uniques": [
+			"[+2 Science] from [Jungle] tiles [in this city]"
+		]
+	},
+	{
 		"name": "Observatory",
 		"maintenance": 6,
 		"percentStatBonus": {
@@ -2368,9 +2391,26 @@
 		]
 	},
 	{
+		"name": "Private Grid",
+		"maintenance": 5,
+		"percentStatBonus": {
+			"science": 10
+		},
+		"specialistSlots": {
+			"Scientist": 1,
+			"Engineer": 1
+		},
+		"requiredTech": "The Internet",
+		"requiredBuilding": "Research Lab",
+		"uniques": [
+			"Consumes [2] [Power]",
+			"Unsellable"
+		]
+	},
+	{
 		"name": "Research City",
 		"cost": 1500,
-		"maintenance": 20,
+		"maintenance": 40,
 		"percentStatBonus": {
 			"science": 100,
 			"production": -50,
@@ -2384,7 +2424,7 @@
 		"requiredBuilding": "University",
 		"uniques": [
 			"Only available <after adopting [Rationalism Complete]>",
-			"[+1 Science] per [1] population [in this city]",
+			"[+1 Science] per [2] population [in this city]",
 			//"[+25]% [Science] [in this city] <during the [Modern era]>",
 			//"[+50]% [Science] [in this city] <during the [Atomic era]>",
 			//"[+75]% [Science] [in this city] <during the [Information era]>",
@@ -2603,22 +2643,6 @@
 		"uniques": [
 			"Consumes [4] [Power]",
 			"[+1 Happiness] per [8] population [in this city]",
-			"Unsellable"
-		]
-	},
-	{
-		"name": "Private Grid",
-		"maintenance": 5,
-		"percentStatBonus": {
-			"science": 10
-		},
-		"specialistSlots": {
-			"Scientist": 1
-		},
-		"requiredTech": "The Internet",
-		"requiredBuilding": "Research Lab",
-		"uniques": [
-			"Consumes [2] [Power]",
 			"Unsellable"
 		]
 	},
