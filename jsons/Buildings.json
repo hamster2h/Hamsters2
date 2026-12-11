@@ -1449,7 +1449,6 @@
 		"specialistSlots": {
 			"Spacefarer": 4
 		},
-		"requiredTech": "Robotics",
 		"requiredBuilding": "Factory",
 		"uniques": [
 			"Space",
@@ -1461,10 +1460,10 @@
 		"name": "Branch Office",
 		"cost": 800,
 		"uniques": [
-			"Only available <if [MP-Branch Companies] is constructed>",
 			"Consumes [1] [Power]",
+			"Must have an owned [Industry] within [6] tiles",
 			"[+3 Production, +1 Gold] from [Industry] tiles [in this city]",
-			"Must have an owned [Industry] within [6] tiles"
+			"Only available <if [MP-Branch Companies] is constructed>"
 		]
 	},
 	{
