@@ -1429,13 +1429,14 @@
 	{
 		"name": "Great Generals I",
 		"uniques": [
-			"[Great General] is earned [50]% faster"
+			"[Great General] is earned [25]% faster"
 		]
 	},
 	{
 		"name": "Great Generals II",
+		"prerequisites": ["Great Generals I"],
 		"uniques": [
-			"[Great General] is earned [100]% faster"
+			"[Great General] is earned [50]% faster"
 		]
 	},
 	{
