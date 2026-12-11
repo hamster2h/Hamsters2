@@ -2178,6 +2178,30 @@
 			"[+2 Production] from [Industrial Complex] tiles [in this city]"
 		]
     },
+	{
+		"name": "Courthouse",
+		"maintenance": 4,
+		"requiredTech": "Mathematics",
+		"uniques": [
+			"Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>"
+		]
+	},
+	{
+		"name": "Circus",
+		"happiness": 2,
+		"requiredTech": "Trapping",
+		"requiredNearbyImprovedResources": [
+			"Ivory",
+			"Horses"
+		]
+	},
+	{
+		"name": "Colosseum",
+		"happiness": 2,
+		"maintenance": 1,
+		"requiredTech": "Construction"
+	},
     {
         "name": "Small Park",
         "cost": 50,
