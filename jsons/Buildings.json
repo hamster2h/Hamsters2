@@ -1413,20 +1413,17 @@
 		"requiredBuilding": "Factory"
     },
 	{
-		"name": "Spaceship Factory",
-		"cost": 1500,
-		"production": 4,
-		"gold": 10,
-		"specialistSlots": {
-			"Spacefarer": 1
+		"name": "Recycling Center",
+		"production": 2,
+		"happiness": -6,
+		"maintenance": 2,
+		"percentStatBonus": {
+			"production": 5,
 		},
-		"requiredTech": "Robotics",
-		"requiredBuilding": "Factory",
+		"requiredTech": "Ecology",
 		"uniques": [
-			"Space",
-			"Consumes [4] [Power]",
-			"[+33]% Production when constructing [Space] units [in this city]",
-			"[+33]% Production when constructing [Space] buildings [in this city]"
+			"Consumes [2] [Power]",
+			"Provides [1] [Aluminum]"
 		]
 	},
 	{
@@ -1444,17 +1441,20 @@
 		]
 	},
 	{
-		"name": "Recycling Center",
-		"production": 2,
-		"happiness": -6,
-		"maintenance": 2,
-		"percentStatBonus": {
-			"production": 5,
+		"name": "Spaceship Factory",
+		"cost": 15000,
+		"production": 12,
+		"gold": 20,
+		"maintenance": 50,
+		"specialistSlots": {
+			"Spacefarer": 4
 		},
-		"requiredTech": "Ecology",
+		"requiredTech": "Robotics",
+		"requiredBuilding": "Factory",
 		"uniques": [
-			"Consumes [2] [Power]",
-			"Provides [1] [Aluminum]"
+			"Space",
+			"Consumes [16] [Power]",
+			"Only available <if [EP-Space Industry] is constructed>"
 		]
 	},
 	{
@@ -1719,9 +1719,21 @@
 		"requiredTech": "Pharmaceuticals",
 		"requiredBuilding": "Hospital",
 		"uniques": [
+			"Consumes [1] [Power]",
 			"[+1 Food] from every specialist [in this city]",
-			"[10]% Food is carried over after population increases [in this city]",
-			"Consumes [1] [Power]"
+			"[10]% Food is carried over after population increases [in this city]"
+		]
+	},
+	{
+		"name": "Bio Facility",
+		"cost": 2000,
+		"percentStatBonus": {
+			"food": 25
+		},
+		"uniques": [
+			"Consumes [1] [Power]",
+			"Only available <if [EP-Genetic Engineering] is constructed>",
+			"[+2 Food] from [All] tiles [in this city]"
 		]
 	},
 	{
@@ -2644,30 +2656,6 @@
 		]
 	},
 	{
-		"name": "Defense Complex",
-		"cost": 850,
-		"cityStrength": 24,
-		"cityHealth": 50,
-		"requiredTech": "Combined Arms",
-		"requiredBuilding": "Military Base",
-		"uniques": [
-			"Consumes [1] [Power]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Bio Facility",
-		"cost": 2000,
-		"percentStatBonus": {
-			"food": 25
-		},
-		"uniques": [
-			"Consumes [1] [Power]",
-			"Only available <if [EP-Genetic Engineering] is constructed>",
-			"[+2 Food] from [All] tiles [in this city]"
-		]
-	},
-	{
 		"name": "Barracks",
 		"maintenance": 1,
 		"requiredTech": "Bronze Working",
@@ -2818,6 +2806,18 @@
 		]
 	},
 	{
+		"name": "Defense Complex",
+		"cost": 850,
+		"cityStrength": 24,
+		"cityHealth": 50,
+		"requiredTech": "Combined Arms",
+		"requiredBuilding": "Military Base",
+		"uniques": [
+			"Consumes [1] [Power]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
 		"name": "Adaptive Base",
 		"cost": 2240,
 		"cityStrength": 25,
@@ -2859,6 +2859,15 @@
 		]
 	},
 	{
+		"name": "Garden",
+		"maintenance": 1,
+		"requiredTech": "Theology",
+		"uniques": [
+			"[+25]% Great Person generation [in this city]",
+			"Must be next to [Fresh water]"
+		]
+	},
+	{
 		"name": "Space Station",
 		"percentStatBonus": {
 			"culture": 10,
@@ -2894,13 +2903,6 @@
 			"[-25]% growth [in this city]",
 			"Never destroyed when the city is captured"
 		]
-	},
-	{
-		"name": "Garden",
-		"uniques": ["[+25]% Great Person generation [in this city]", "Must be next to [Fresh water]"],
-		"hurryCostModifier": 25,
-		"maintenance": 1,
-		"requiredTech": "Theology"
 	},
 	{
 		"name": "Composite Factory",
@@ -3294,13 +3296,13 @@
 		]
 	},
 	{
-		"name": "EP-Early SSKE",
+		"name": "EP-Space Industry",
 		"isNationalWonder": true,
 		"cost": 1,
 		"uniques": [
 			"Comment [Atomic Perk]",
-			"Free [SSKE Strike] appears",
-			"Gain a free [Spaceship Factory] [in all cities]",
+			"Comment [Enables construction of [Spaceship Factories]]",
+			"[4] free [SSKE Strike] units appear",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [2] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
