@@ -15,19 +15,6 @@
 		]
 	},
 	{
-		"name": "Longhouse",
-		"uniqueTo": "Iroquois",
-		"cost": 600,
-		"production": 2,
-		"maintenance": 2,
-		"requiredTech": "Iron Working",
-		"uniques": [
-			"[+1 Production] from [Forest] tiles [in all cities]",
-			"[+1 Production] from [Jungle] tiles [in all cities]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
 		"name": "Coffee House",
 		"uniqueTo": "Austria",
 		"cost": 100,
@@ -54,19 +41,6 @@
 		]
 	},
 	{
-		"name": "Stave Church",
-		"uniqueTo": "Norway",
-		"cost": 100,
-		"faith": 2,
-		"maintenance": 2,
-		"requiredTech": "Philosophy",
-		"requiredBuilding": "Shrine",
-		"uniques": [
-			"[+1 Food] from [Snow] tiles [in this city]",
-			"Free Great Person <upon turn start> <every [80] turns>"
-		]
-	},
-	{
 		"name": "Floating Gardens",
 		"uniqueTo": "Aztecs",
 		"food": 2,
@@ -79,64 +53,6 @@
 		"uniques": [
 			"[+1 Food] from [Lakes] tiles [in this city]",
 			"Must be next to [Fresh water]"
-		]
-	},
-	{
-		"name": "Burial Tomb",
-		"uniqueTo": "Egypt",
-		"faith": 2,
-		"happiness": 2,
-		"maintenance": 0,
-		"requiredTech": "Philosophy",
-		"requiredBuilding": "Shrine",
-		"uniques": [
-			"[+100]% Gold given to enemy if city is captured <in this city>",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Paper Maker",
-		"uniqueTo": "China",
-		"cost": 250,
-		"maintenance": 2,
-		"percentStatBonus": {
-			"science": 15
-		},
-		"requiredTech": "Writing",
-		"uniques": [
-			"[+1 Culture] per [1] social policies adopted"
-		]
-	},
-	{
-		"name": "Royal Library",
-		"uniqueTo": "Assyria",
-		"replaces": "Library",
-		"culture": 2,
-		"maintenance": 2,
-		"requiredTech": "Writing",
-		"uniques": [
-			"[+1 Science] per [1] population [in this city]",
-			"New [Military] units start with [15] XP [in this city]"
-		]
-	},
-	{
-		"name": "Wat",
-		"uniqueTo": "Siam",
-		"science": 2,
-		"culture": 4,
-		"faith": 4,
-		"maintenance": 2,
-		"percentStatBonus": {
-			"science": 25
-		},
-		"specialistSlots": {
-			"Scientist": 1
-		},
-		"requiredTech": "Education",
-		"requiredBuilding": "Library",
-		"uniques": [
-			"[+1 Science] from [Jungle] tiles [in this city]",
-			"[+1 Science] from [Forest] tiles [in this city]"
 		]
 	},
 	{
@@ -183,114 +99,7 @@
 		"maintenance": 1,
 		"requiredTech": "Construction",
 		"uniques": [
-			"[+2 Production, +3 Gold] <after discovering [Industrialization]>",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Pyramid",
-		"uniqueTo": "The Maya",
-		"cost": 60,
-		"faith": 1,
-		"science": 1,
-		"culture": 4,
-		"maintenance": 1,
-		"requiredTech": "Pottery"
-	},
-	{
-		"name": "Stele",
-		"uniqueTo": "Ethiopia",
-		"cost": 80,
-		"culture": 2,
-		"faith": 4,
-		"maintenance": 1,
-		"uniques": [
-			"[+1 Faith] from each Trade Route"
-		]
-	},
-	{
-		"name": "Ceilidh Hall",
-		"uniqueTo": "Celts",
-		"replaces": "Opera House",
-		"culture": 3,
-		"happiness": 2,
-		"maintenance": 2,
-		"requiredTech": "Acoustics",
-		"requiredBuilding": "Amphitheater",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Scottish Ceilidh Hall",
-		"uniqueTo": "Scotland",
-		"replaces": "Opera House",
-		"culture": 4,
-		"happiness": 2,
-		"maintenance": 2,
-		"specialistSlots": {
-			"Artist": 1
-		},
-		"requiredTech": "Acoustics",
-		"requiredBuilding": "Amphitheater",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Shrine",
-		"cost": 50,
-		"faith": 1,
-		"maintenance": 1,
-		"requiredTech": "Pottery",
-		"uniques": [
-			"Only available <when religion is enabled>"
-		]
-	},
-	{
-		"name": "Temple",
-		"faith": 2,
-		"maintenance": 2,
-		"specialistSlots": {
-			"Prophet": 1
-		},
-		"requiredTech": "Philosophy",
-		"requiredBuilding": "Shrine",
-		"uniques": [
-			"Only available <when religion is enabled>",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Mud Pyramid Mosque",
-		"uniqueTo": "Songhai",
-		"replaces": "Temple",
-		"culture": 3,
-		"faith": 2,
-		"maintenance": 1,
-		"specialistSlots": {
-			"Prophet": 2
-		},
-		"requiredTech": "Philosophy",
-		"requiredBuilding": "Shrine"
-	},
-	{
-		"name": "Ziggurat",
-		"uniqueTo": "Sumeria",
-		"replaces": "Temple",
-		"faith": 4,
-		"maintenance": 2,
-		"percentStatBonus": {
-			"science": 15
-		},
-		"specialistSlots": {
-			"Prophet": 1
-		},
-		"requiredTech": "Philosophy",
-		"requiredBuilding": "Shrine",
-		"uniques":[
-			"Gain [20] [Faith] <upon discovering [Classical era] technology> <(modified by game speed)>",
-			"Gain [21] [Faith] <upon discovering [Medieval era] technology> <(modified by game speed)>",
+			"[+4 Production, +6 Gold] <after discovering [Industrialization]>",
 			"Destroyed when the city is captured"
 		]
 	},
@@ -609,71 +418,6 @@
 		"requiredBuilding": "Arsenal",
 		"uniques": [
 			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Stable",
-		"maintenance": 1,
-		"requiredNearbyImprovedResources": [
-			"Horses",
-			"Sheep",
-			"Cattle"
-		],
-		"requiredTech": "Horseback Riding",
-		"uniques": [
-			"[+15]% Production when constructing [Mounted] units [in this city]",
-			"[+1 Production] from [Pasture] tiles [in this city]"
-		]
-	},
-	{
-		"name": "Ducal Stable",
-		"uniqueTo": "Poland",
-		"replaces": "Stable",
-		"maintenance": 1,
-		"requiredNearbyImprovedResources": [
-			"Horses",
-			"Sheep",
-			"Cattle"
-		],
-		"requiredTech": "Horseback Riding",
-		"uniques": [
-			"[+15]% Production when constructing [Mounted] units [in this city]",
-			"[+1 Production, +1 Gold] from [Pasture] tiles [in this city]",
-			"New [Mounted] units start with [15] XP [in this city]"
-		]
-	},
-	{
-		"name": "Ocupada Estable",
-		"uniqueTo": "Argentina",
-		"replaces": "Stable",
-		"maintenance": 1,
-		"requiredNearbyImprovedResources": [
-			"Horses",
-			"Sheep",
-			"Cattle"
-		],
-		"requiredTech": "Horseback Riding",
-		"uniques": [
-			"[+15]% Production when constructing [Mounted] units [in this city]",
-			"[+1 Production, +1 Food] from [Pasture] tiles [in this city]",
-			"[+1 Production] from [Farm] tiles [in this city]"
-		]
-	},
-	{
-		"name": "Manchu Stable",
-		"uniqueTo": "Manchuria",
-		"replaces": "Stable",
-		"maintenance": 2,
-		"requiredNearbyImprovedResources": [
-			"Horses",
-			"Sheep",
-			"Cattle"
-		],
-		"requiredTech": "Horseback Riding",
-		"uniques": [
-			"[+15]% Production when constructing [Mounted] units [in this city]",
-			"[+2 Production] from [Pasture] tiles [in this city]",
-			"Provides [1] [Horses]"
 		]
 	},
 	{
@@ -1802,6 +1546,19 @@
 		"requiredTech": "Metal Casting"
 	},
 	{
+		"name": "Longhouse",
+		"uniqueTo": "Iroquois",
+		"cost": 600,
+		"production": 2,
+		"maintenance": 2,
+		"requiredTech": "Iron Working",
+		"uniques": [
+			"[+1 Production] from [Forest] tiles [in all cities]",
+			"[+1 Production] from [Jungle] tiles [in all cities]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
 		"name": "Windmill",
 		"production": 2,
 		"maintenance": 2,
@@ -1948,18 +1705,6 @@
 		]
     },
 	{
-		"name": "Medical Lab",
-		"cost": 500,
-		"maintenance": 3,
-		"requiredTech": "Pharmaceuticals",
-		"requiredBuilding": "Hospital",
-		"uniques": [
-			"[+1 Food] from every specialist [in this city]",
-			"[10]% Food is carried over after population increases [in this city]",
-			"Consumes [1] [Power]"
-		]
-	},
-	{
         "name": "Mushroom Farm",
         "cost": 200,
 		"maintenance": 2,
@@ -1983,6 +1728,88 @@
 			"Horses"
 		],
         "requiredTech": "Animal Husbandry"
+    },
+	{
+		"name": "Stable",
+		"maintenance": 1,
+		"requiredNearbyImprovedResources": [
+			"Horses",
+			"Sheep",
+			"Cattle"
+		],
+		"requiredTech": "Horseback Riding",
+		"uniques": [
+			"[+15]% Production when constructing [Mounted] units [in this city]",
+			"[+1 Production] from [Pasture] tiles [in this city]"
+		]
+	},
+	{
+		"name": "Ducal Stable",
+		"uniqueTo": "Poland",
+		"replaces": "Stable",
+		"maintenance": 1,
+		"requiredNearbyImprovedResources": [
+			"Horses",
+			"Sheep",
+			"Cattle"
+		],
+		"requiredTech": "Horseback Riding",
+		"uniques": [
+			"[+15]% Production when constructing [Mounted] units [in this city]",
+			"[+1 Production, +1 Gold] from [Pasture] tiles [in this city]",
+			"New [Mounted] units start with [15] XP [in this city]"
+		]
+	},
+	{
+		"name": "Ocupada Estable",
+		"uniqueTo": "Argentina",
+		"replaces": "Stable",
+		"maintenance": 1,
+		"requiredNearbyImprovedResources": [
+			"Horses",
+			"Sheep",
+			"Cattle"
+		],
+		"requiredTech": "Horseback Riding",
+		"uniques": [
+			"[+15]% Production when constructing [Mounted] units [in this city]",
+			"[+1 Production, +1 Food] from [Pasture] tiles [in this city]",
+			"[+1 Production] from [Farm] tiles [in this city]"
+		]
+	},
+	{
+		"name": "Manchu Stable",
+		"uniqueTo": "Manchuria",
+		"replaces": "Stable",
+		"maintenance": 2,
+		"requiredNearbyImprovedResources": [
+			"Horses",
+			"Sheep",
+			"Cattle"
+		],
+		"requiredTech": "Horseback Riding",
+		"uniques": [
+			"[+15]% Production when constructing [Mounted] units [in this city]",
+			"[+2 Production] from [Pasture] tiles [in this city]",
+			"Provides [1] [Horses]"
+		]
+	},
+	{
+		"name": "Water Mill",
+		"maintenance": 2,
+		"requiredTech": "The Wheel",
+		"uniques": [
+			"Must be on [River]",
+			"[+1 Food, +1 Production] from [River] tiles [in this city]"
+		]
+	},
+    {
+        "name": "Warehouses",
+        "cost": 100,
+        "food": 2,
+        "production": 2,
+        "maintenance": 2,
+        "requiredTech": "Sailing"
     },
     {
         "name": "Smokery",
@@ -2067,22 +1894,27 @@
 		]
     },
 	{
-		"name": "Water Mill",
-		"maintenance": 2,
-		"requiredTech": "The Wheel",
+		"name": "Hospital",
+		"food": 3,
+		"maintenance": 10,
+		"requiredTech": "Biology",
+		"requiredBuilding": "Aqueduct",
 		"uniques": [
-			"Must be on [River]",
-			"[+1 Food, +1 Production] from [River] tiles [in this city]"
+			"[+5]% [Food] [in this city] <with [Power]>"
 		]
 	},
-    {
-        "name": "Warehouses",
-        "cost": 100,
-        "food": 2,
-        "production": 2,
-        "maintenance": 2,
-        "requiredTech": "Sailing"
-    },
+	{
+		"name": "Medical Lab",
+		"cost": 500,
+		"maintenance": 3,
+		"requiredTech": "Pharmaceuticals",
+		"requiredBuilding": "Hospital",
+		"uniques": [
+			"[+1 Food] from every specialist [in this city]",
+			"[10]% Food is carried over after population increases [in this city]",
+			"Consumes [1] [Power]"
+		]
+	},
 	{
 		"name": "Lighthouse",
 		"cost": 75,
@@ -2178,6 +2010,89 @@
 			"[+2 Production] from [Industrial Complex] tiles [in this city]"
 		]
     },
+	{
+		"name": "Shrine",
+		"cost": 50,
+		"faith": 1,
+		"maintenance": 1,
+		"requiredTech": "Pottery",
+		"uniques": [
+			"Only available <when religion is enabled>"
+		]
+	},
+	{
+		"name": "Temple",
+		"faith": 2,
+		"maintenance": 2,
+		"specialistSlots": {
+			"Prophet": 1
+		},
+		"requiredTech": "Philosophy",
+		"requiredBuilding": "Shrine",
+		"uniques": [
+			"Only available <when religion is enabled>",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Mud Pyramid Mosque",
+		"uniqueTo": "Songhai",
+		"replaces": "Temple",
+		"culture": 3,
+		"faith": 2,
+		"maintenance": 1,
+		"specialistSlots": {
+			"Prophet": 2
+		},
+		"requiredTech": "Philosophy",
+		"requiredBuilding": "Shrine"
+	},
+	{
+		"name": "Ziggurat",
+		"uniqueTo": "Sumeria",
+		"replaces": "Temple",
+		"faith": 4,
+		"maintenance": 2,
+		"percentStatBonus": {
+			"science": 15
+		},
+		"specialistSlots": {
+			"Prophet": 1
+		},
+		"requiredTech": "Philosophy",
+		"requiredBuilding": "Shrine",
+		"uniques":[
+			"Gain [20] [Faith] <upon discovering [Classical era] technology> <(modified by game speed)>",
+			"Gain [21] [Faith] <upon discovering [Medieval era] technology> <(modified by game speed)>",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Stave Church",
+		"uniqueTo": "Norway",
+		"cost": 100,
+		"faith": 2,
+		"maintenance": 2,
+		"requiredTech": "Philosophy",
+		"requiredBuilding": "Shrine",
+		"uniques": [
+			"[+1 Food] from [Snow] tiles [in this city]",
+			"Free Great Person <upon turn start> <every [80] turns>"
+		]
+	},
+	{
+		"name": "Burial Tomb",
+		"uniqueTo": "Egypt",
+		"faith": 2,
+		"happiness": 2,
+		"maintenance": 0,
+		"requiredTech": "Philosophy",
+		"requiredBuilding": "Shrine",
+		"uniques": [
+			"[+100]% Gold given to enemy if city is captured <in this city>",
+			"Destroyed when the city is captured"
+		]
+	},
 	{
 		"name": "Courthouse",
 		"maintenance": 4,
@@ -2363,6 +2278,31 @@
 		]
 	},
 	{
+		"name": "Royal Library",
+		"uniqueTo": "Assyria",
+		"replaces": "Library",
+		"culture": 2,
+		"maintenance": 2,
+		"requiredTech": "Writing",
+		"uniques": [
+			"[+1 Science] per [1] population [in this city]",
+			"New [Military] units start with [15] XP [in this city]"
+		]
+	},
+	{
+		"name": "Paper Maker",
+		"uniqueTo": "China",
+		"cost": 250,
+		"maintenance": 2,
+		"percentStatBonus": {
+			"science": 15
+		},
+		"requiredTech": "Writing",
+		"uniques": [
+			"[+1 Culture] per [1] social policies adopted"
+		]
+	},
+	{
 		"name": "University",
 		"maintenance": 2,
 		"percentStatBonus": {
@@ -2375,6 +2315,26 @@
 		"requiredBuilding": "Library",
 		"uniques": [
 			"[+2 Science] from [Jungle] tiles [in this city]"
+		]
+	},
+	{
+		"name": "Wat",
+		"uniqueTo": "Siam",
+		"science": 2,
+		"culture": 4,
+		"faith": 4,
+		"maintenance": 2,
+		"percentStatBonus": {
+			"science": 25
+		},
+		"specialistSlots": {
+			"Scientist": 1
+		},
+		"requiredTech": "Education",
+		"requiredBuilding": "Library",
+		"uniques": [
+			"[+1 Science] from [Jungle] tiles [in this city]",
+			"[+1 Science] from [Forest] tiles [in this city]"
 		]
 	},
 	{
@@ -2466,13 +2426,62 @@
 		]
 	},
 	{
-		"name": "Hospital",
-		"food": 3,
-		"maintenance": 10,
-		"requiredTech": "Biology",
-		"requiredBuilding": "Aqueduct",
+		"name": "Monument",
+		"culture": 2,
+		"cost": 40,
+		"maintenance": 1,
 		"uniques": [
-			"[+5]% [Food] [in this city] <with [Power]>"
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Stele",
+		"uniqueTo": "Ethiopia",
+		"cost": 80,
+		"culture": 2,
+		"faith": 4,
+		"maintenance": 1,
+		"uniques": [
+			"[+1 Faith] from each Trade Route"
+		]
+	},
+	{
+		"name": "Pyramid",
+		"uniqueTo": "The Maya",
+		"cost": 60,
+		"faith": 1,
+		"science": 1,
+		"culture": 4,
+		"maintenance": 1,
+		"requiredTech": "Pottery"
+	},
+	{
+		"name": "Ceilidh Hall",
+		"uniqueTo": "Celts",
+		"replaces": "Opera House",
+		"culture": 3,
+		"happiness": 2,
+		"maintenance": 2,
+		"requiredTech": "Acoustics",
+		"requiredBuilding": "Amphitheater",
+		"uniques": [
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Scottish Ceilidh Hall",
+		"uniqueTo": "Scotland",
+		"replaces": "Opera House",
+		"culture": 4,
+		"happiness": 2,
+		"maintenance": 2,
+		"specialistSlots": {
+			"Artist": 1
+		},
+		"requiredTech": "Acoustics",
+		"requiredBuilding": "Amphitheater",
+		"uniques": [
+			"Destroyed when the city is captured"
 		]
 	},
 	{
