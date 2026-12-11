@@ -1442,17 +1442,17 @@
 	},
 	{
 		"name": "Spaceship Factory",
-		"cost": 15000,
-		"production": 12,
-		"gold": 20,
-		"maintenance": 50,
+		"cost": 8000,
+		"production": 8,
+		"gold": 15,
+		"maintenance": 40,
 		"specialistSlots": {
 			"Spacefarer": 4
 		},
 		"requiredBuilding": "Factory",
 		"uniques": [
 			"Space",
-			"Consumes [16] [Power]",
+			"Consumes [12] [Power]",
 			"Only available <if [EP-Space Industry] is constructed>"
 		]
 	},
