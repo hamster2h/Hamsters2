@@ -48,12 +48,17 @@
     {
         "name": "Militaristic",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[20] turns",
-            "[+1 Happiness] per [6] population [in all cities] <when at war>"
+            "[+2 Science] [in all cities]",
+            "[+4 Science] [in all cities] <starting from the [Medieval era]>",
+            "[+6 Science] [in all cities] <starting from the [Industrial era]>",
+            "Provides [{Military} {Land}] units every ≈[30] turns",
+            "[+1 Happiness] [in all cities] <when at war>"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
-            "[+1 Happiness] per [3] population [in all cities] <when at war>",
+            "[+4 Science] [in all cities]",
+            "[+8 Science] [in all cities] <starting from the [Medieval era]>",
+            "[+12 Science] [in all cities] <starting from the [Industrial era]>",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+2 Happiness] [in all cities] <when at war>"
         ],
         "color": [255, 0, 0]
