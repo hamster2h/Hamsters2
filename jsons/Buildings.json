@@ -166,261 +166,6 @@
 		]
 	},
 	{
-		"name": "Bazaar",
-		"uniqueTo": "Arabia",
-		"replaces": "Market",
-		"gold": 2,
-		"percentStatBonus": {
-			"gold": 25
-		},
-		"specialistSlots": {
-			"Merchant": 1
-		},
-		"requiredTech": "Currency",
-		"uniques": [
-			"Provides 1 extra copy of each improved luxury resource near this City",
-			"[+8 Gold] from [Oil] tiles [in this city]",
-			"[+2 Gold] from [Oasis] tiles [in this city]"
-		]
-	},
-	{
-		"name": "Bank",
-		"gold": 2,
-		"percentStatBonus": {
-			"gold": 25
-		},
-		"specialistSlots": {
-			"Merchant": 1
-		},
-		"requiredTech": "Banking",
-		"requiredBuilding": "Market",
-		"uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]"
-		]
-	},
-	{
-		"name": "Satrap's Court",
-		"uniqueTo": "Persia",
-		"replaces": "Bank",
-		"gold": 3,
-		"happiness": 2,
-		"percentStatBonus": {
-			"gold": 25
-		},
-		"specialistSlots": {
-			"Merchant": 2
-		},
-		"requiredTech": "Banking",
-		"requiredBuilding": "Market",
-		"uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]",
-			"[+1 Gold, +1 Culture] from each Trade Route"
-		]
-	},
-	{
-		"name": "Canton Factory",
-		"uniqueTo": "Manchuria",
-		"replaces": "Bank",
-		"cost": 100,
-		"gold": 2,
-		"percentStatBonus": {
-			"gold": 35
-		},
-		"specialistSlots": {
-			"Merchant": 2
-		},
-		"requiredTech": "Banking",
-		"requiredBuilding": "Market",
-		"uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]"
-		]
-	},
-	{
-        "name": "Hanse",
-		"uniqueTo": "Germany",
-        "replaces": "Bank",
-		"cost": 150,
-        "gold": 2,
-        "percentStatBonus": {
-			"gold": 25
-		},
-        "specialistSlots": {
-			"Merchant": 1
-		},
-		"requiredTech": "Guilds",
-		"requiredBuilding": "Market",
-        "uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]",
-			"[+25]% Production when constructing [Production] buildings [in this city]",
-			"[+1 Gold] from each Trade Route"
-		]
-    },
-	{
-		"name": "Stock Exchange",
-		"gold": 4,
-		"percentStatBonus": {
-			"gold": 10
-		},
-		"specialistSlots": {
-			"Merchant": 2
-		},
-		"requiredTech": "Electricity",
-		"requiredBuilding": "Bank",
-		"uniques": [
-			"[+15]% [Gold] [in this city] <with [Power]>"
-		]
-	},
-	{
-		"name": "Barracks",
-		"maintenance": 1,
-		"requiredTech": "Bronze Working",
-		"uniques": [
-			"New [Military] units start with [15] XP [in this city]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Ikanda",
-		"uniqueTo": "Zulu",
-		"replaces": "Barracks",
-		"maintenance": 1,
-		"requiredTech": "Bronze Working",
-		"uniques": [
-			"New [Military] units start with [15] XP [in this city]",
-			"Destroyed when the city is captured",
-			"All newly-trained [Sword] units [in this city] receive the [Buffalo Horns I] promotion",
-			"All newly-trained [Mounted] units [in this city] receive the [Buffalo Horns I] promotion"
-		]
-	},
-	{
-		"name": "Krepost",
-		"uniqueTo": "Russia",
-		"replaces": "Barracks",
-		"maintenance": 2,
-		"requiredTech": "Bronze Working",
-		"uniques": [
-			"[+1 Food] from [Tundra] tiles [in this city]",
-			"[+1 Food] from [Snow] tiles [in this city]",
-			"[-20]% Culture cost of natural border growth [in this city]",
-			"[-25]% Gold cost of acquiring tiles [in this city]",
-			"New [Military] units start with [15] XP [in this city]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Vo Khi",
-		"uniqueTo": "Vietnam",
-		"replaces": "Barracks",
-		"maintenance": 1,
-		"requiredTech": "Bronze Working",
-		"uniques": [
-			"New [Military] units start with [15] XP [in this city]",
-			"All newly-trained [relevant] units [in this city] receive the [Woodsman] promotion",
-			"[+1 Culture] from [Marsh] tiles [in this city]",
-			"[+1 Culture] from [Jungle] tiles [in this city]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Armory",
-		"maintenance": 2,
-		"requiredTech": "Steel",
-		"requiredBuilding": "Barracks",
-		"uniques": [
-			"New [Military] units start with [15] XP [in this city]",
-			"[+25]% Production when constructing [Military] units [in this city]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Military Academy",
-		"maintenance": 4,
-		"specialistSlots": {
-			"General": 1
-		},
-		"requiredTech": "Military Science",
-		"requiredBuilding": "Armory",
-		"uniques": [
-			"New [Military] units start with [15] XP [in this city]",
-			"[+25]% Production when constructing [Military] units [in this city]",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Walls",
-		"cityStrength": 5,
-		"cityHealth": 60,
-		"requiredTech": "Masonry",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Walls of Babylon",
-		"uniqueTo": "Babylon",
-		"replaces": "Walls",
-		"cost": 65,
-		"cityStrength": 6,
-		"cityHealth": 120,
-		"culture": 2,
-		"requiredTech": "Masonry",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Castle",
-		"cityStrength": 7,
-		"cityHealth": 30,
-		"specialistSlots": {
-			"General": 1
-		},
-		"requiredTech": "Chivalry",
-		"requiredBuilding": "Walls",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Mughal Fort",
-		"uniqueTo": "India",
-		"replaces": "Castle",
-		"cost": 150,
-		"cityStrength": 7,
-		"cityHealth": 30,
-		"culture": 2,
-		"specialistSlots": {
-			"General": 1
-		},
-		"requiredTech": "Chivalry",
-		"requiredBuilding": "Walls",
-		"uniques": [
-			"[+1 Gold] [in this city] <after discovering [Flight]>",
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Arsenal",
-		"cost": 300,
-		"cityStrength": 9,
-		"cityHealth": 30,
-		"requiredTech": "Metallurgy",
-		"requiredBuilding": "Castle",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
-		"name": "Military Base",
-		"cityStrength": 12,
-		"cityHealth": 30,
-		"requiredTech": "Replaceable Parts",
-		"requiredBuilding": "Arsenal",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
-	},
-	{
 		"name": "Circus Maximus",
 		"isNationalWonder": true,
 		"cost": 125,
@@ -1621,20 +1366,6 @@
         "requiredTech": "Combustion",
 		"requiredBuilding": "Workshop"
     },
-    {
-        "name": "Manufacturing Plant",
-        "cost": 500,
-        "production": 4,
-        "gold": 4,
-        "maintenance": 2,
-        "percentStatBonus": {
-			"production": 20
-		},
-        "specialistSlots": {
-			"Engineer": 2
-		},
-        "requiredTech": "Robotics"
-    },
 	{
         "name": "Powder Mill",
         "cost": 150,
@@ -1664,6 +1395,76 @@
 		"requiredBuilding": "Workshop",
 		"uniques": [
 			"[+10]% [Production] [in this city] <with [Power]>"
+		]
+	},
+	{
+        "name": "Manufacturing Plant",
+        "cost": 500,
+        "production": 4,
+        "gold": 4,
+        "maintenance": 4,
+        "percentStatBonus": {
+			"production": 20
+		},
+        "specialistSlots": {
+			"Engineer": 2
+		},
+        "requiredTech": "Robotics",
+		"requiredBuilding": "Factory"
+    },
+	{
+		"name": "Spaceship Factory",
+		"cost": 1500,
+		"production": 4,
+		"gold": 10,
+		"specialistSlots": {
+			"Spacefarer": 1
+		},
+		"requiredTech": "Robotics",
+		"requiredBuilding": "Factory",
+		"uniques": [
+			"Space",
+			"Consumes [4] [Power]",
+			"[+33]% Production when constructing [Space] units [in this city]",
+			"[+33]% Production when constructing [Space] buildings [in this city]"
+		]
+	},
+	{
+		"name": "Nano-Factory",
+		"production": 2,
+		"maintenance": 8,
+		"percentStatBonus": {
+			"production": 25
+		},
+		"requiredTech": "Nanotechnology",
+		"requiredBuilding": "Factory",
+		"uniques": [
+			"Consumes [8] [Power]",
+			"Provides [2] [Composites]"
+		]
+	},
+	{
+		"name": "Recycling Center",
+		"production": 2,
+		"happiness": -6,
+		"maintenance": 2,
+		"percentStatBonus": {
+			"production": 5,
+		},
+		"requiredTech": "Ecology",
+		"uniques": [
+			"Consumes [2] [Power]",
+			"Provides [1] [Aluminum]"
+		]
+	},
+	{
+		"name": "Branch Office",
+		"cost": 800,
+		"uniques": [
+			"Only available <if [MP-Branch Companies] is constructed>",
+			"Consumes [1] [Power]",
+			"[+3 Production, +1 Gold] from [Industry] tiles [in this city]",
+			"Must have an owned [Industry] within [6] tiles"
 		]
 	},
 	{
@@ -2094,6 +1895,54 @@
 		]
 	},
 	{
+		"name": "Cathedral",
+		"cost": 0,
+		"faith": 1,
+		"culture": 3,
+		"happiness": 1,
+		"specialistSlots": {
+			"Artist": 1
+		},
+		"uniques": [
+			"Unbuildable",
+			"Only available <when religion is enabled>"
+		]
+	},
+	{
+		"name": "Monastery",
+		"cost": 0,
+		"culture": 2,
+		"faith": 2,
+		"uniques": [
+			"Unbuildable",
+			"Only available <when religion is enabled>",
+			"[+1 Culture, +1 Faith] from [Wine] tiles [in this city]",
+			"[+1 Culture, +1 Faith] from [Incense] tiles [in this city]"
+		]
+	},
+	{
+		"name": "Mosque",
+		"cost": 0,
+		"culture": 2,
+		"faith": 3,
+		"happiness": 1,
+		"uniques": [
+			"Unbuildable",
+			"Only available <when religion is enabled>"
+		]
+	},
+	{
+		"name": "Pagoda",
+		"cost": 0,
+		"culture": 2,
+		"faith": 2,
+		"happiness": 2,
+		"uniques": [
+			"Unbuildable",
+			"Only available <when religion is enabled>"
+		]
+	}
+	{
 		"name": "Courthouse",
 		"maintenance": 4,
 		"requiredTech": "Mathematics",
@@ -2193,18 +2042,26 @@
 		]
     },
 	{
-		"name": "Concentration Camp",
-		"cost": 800,
-		"happiness": 2,
-		"maintenance": 5,
-		"percentStatBonus": {
-			"production": 25,
-			"gold": 25
-		},
+		"name": "Stadium",
+		"cost": 500,
+		"happiness": 4,
+		"maintenance": 6,
+		"requiredTech": "Refrigeration",
 		"uniques": [
-			"Only available <in cities with at least [10] [Population]> <after adopting [Fascism]>",
-			"[-2] population [in this city]",
-			"Destroyed when the city is captured"
+			"Consumes [2] [Power]",
+			"[+1 Happiness] per [8] population [in this city]"
+		]
+	},
+	{
+		"name": "Virtual Space",
+		"cost": 850,
+		"happiness": 2,
+		"maintenance": 4,
+		"requiredTech": "Artificial Intelligence",
+		"uniques": [
+			"Consumes [4] [Power]",
+			"[+1 Happiness] per [8] population [in this city]",
+			"Unsellable"
 		]
 	},
 	{
@@ -2456,6 +2313,32 @@
 		"requiredTech": "Pottery"
 	},
 	{
+		"name": "Amphitheater",
+		"culture": 3,
+		"specialistSlots": {
+			"Artist": 1
+		},
+		"maintenance": 2,
+		"requiredBuilding": "Monument",
+		"requiredTech": "Drama and Poetry",
+		"uniques": [
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Opera House",
+		"culture": 4,
+		"maintenance": 2,
+		"specialistSlots": {
+			"Artist": 1
+		},
+		"requiredBuilding": "Amphitheater",
+		"requiredTech": "Acoustics",
+		"uniques": [
+			"Destroyed when the city is captured"
+		]
+	},
+	{
 		"name": "Ceilidh Hall",
 		"uniqueTo": "Celts",
 		"replaces": "Opera House",
@@ -2557,6 +2440,111 @@
 		]
 	},
 	{
+		"name": "Bazaar",
+		"uniqueTo": "Arabia",
+		"replaces": "Market",
+		"gold": 2,
+		"percentStatBonus": {
+			"gold": 25
+		},
+		"specialistSlots": {
+			"Merchant": 1
+		},
+		"requiredTech": "Currency",
+		"uniques": [
+			"Provides 1 extra copy of each improved luxury resource near this City",
+			"[+8 Gold] from [Oil] tiles [in this city]",
+			"[+2 Gold] from [Oasis] tiles [in this city]"
+		]
+	},
+	{
+		"name": "Bank",
+		"gold": 2,
+		"percentStatBonus": {
+			"gold": 25
+		},
+		"specialistSlots": {
+			"Merchant": 1
+		},
+		"requiredTech": "Banking",
+		"requiredBuilding": "Market",
+		"uniques": [
+			"[+25]% Production when constructing [Military] units [in this city]"
+		]
+	},
+	{
+		"name": "Satrap's Court",
+		"uniqueTo": "Persia",
+		"replaces": "Bank",
+		"gold": 3,
+		"happiness": 2,
+		"percentStatBonus": {
+			"gold": 25
+		},
+		"specialistSlots": {
+			"Merchant": 2
+		},
+		"requiredTech": "Banking",
+		"requiredBuilding": "Market",
+		"uniques": [
+			"[+25]% Production when constructing [Military] units [in this city]",
+			"[+1 Gold, +1 Culture] from each Trade Route"
+		]
+	},
+	{
+		"name": "Canton Factory",
+		"uniqueTo": "Manchuria",
+		"replaces": "Bank",
+		"cost": 100,
+		"gold": 2,
+		"percentStatBonus": {
+			"gold": 35
+		},
+		"specialistSlots": {
+			"Merchant": 2
+		},
+		"requiredTech": "Banking",
+		"requiredBuilding": "Market",
+		"uniques": [
+			"[+25]% Production when constructing [Military] units [in this city]"
+		]
+	},
+	{
+        "name": "Hanse",
+		"uniqueTo": "Germany",
+        "replaces": "Bank",
+		"cost": 150,
+        "gold": 2,
+        "percentStatBonus": {
+			"gold": 25
+		},
+        "specialistSlots": {
+			"Merchant": 1
+		},
+		"requiredTech": "Guilds",
+		"requiredBuilding": "Market",
+        "uniques": [
+			"[+25]% Production when constructing [Military] units [in this city]",
+			"[+25]% Production when constructing [Production] buildings [in this city]",
+			"[+1 Gold] from each Trade Route"
+		]
+    },
+	{
+		"name": "Stock Exchange",
+		"gold": 4,
+		"percentStatBonus": {
+			"gold": 10
+		},
+		"specialistSlots": {
+			"Merchant": 2
+		},
+		"requiredTech": "Electricity",
+		"requiredBuilding": "Bank",
+		"uniques": [
+			"[+15]% [Gold] [in this city] <with [Power]>"
+		]
+	},
+	{
 		"name": "Hydro Plant",
 		"cost": 360,
 		"maintenance": 3,
@@ -2616,70 +2604,6 @@
 		]
 	},
 	{
-		"name": "Recycling Center",
-		"production": 2,
-		"happiness": -6,
-		"maintenance": 2,
-		"percentStatBonus": {
-			"production": 5,
-		},
-		"requiredTech": "Ecology",
-		"uniques": [
-			"Consumes [2] [Power]",
-			"Provides [1] [Aluminum]"
-		]
-	},
-	{
-		"name": "Branch Office",
-		"cost": 800,
-		"uniques": [
-			"Only available <if [MP-Branch Companies] is constructed>",
-			"Consumes [1] [Power]",
-			"[+3 Production, +1 Gold] from [Industry] tiles [in this city]",
-			"Must have an owned [Industry] within [6] tiles"
-		]
-	},
-	{
-		"name": "Spaceship Factory",
-		"cost": 1500,
-		"production": 4,
-		"gold": 10,
-		"specialistSlots": {
-			"Spacefarer": 1
-		},
-		"requiredTech": "Robotics",
-		"requiredBuilding": "Factory",
-		"uniques": [
-			"Consumes [4] [Power]",
-			"Space",
-			"[+33]% Production when constructing [Space] units [in this city]",
-			"[+33]% Production when constructing [Space] buildings [in this city]"
-		]
-	},
-	{
-		"name": "Stadium",
-		"cost": 500,
-		"happiness": 4,
-		"maintenance": 6,
-		"requiredTech": "Refrigeration",
-		"uniques": [
-			"Consumes [2] [Power]",
-			"[+1 Happiness] per [8] population [in this city]"
-		]
-	},
-	{
-		"name": "Virtual Space",
-		"cost": 850,
-		"happiness": 2,
-		"maintenance": 4,
-		"requiredTech": "Artificial Intelligence",
-		"uniques": [
-			"Consumes [4] [Power]",
-			"[+1 Happiness] per [8] population [in this city]",
-			"Unsellable"
-		]
-	},
-	{
 		"name": "Defense Complex",
 		"cost": 850,
 		"cityStrength": 24,
@@ -2704,39 +2628,153 @@
 		]
 	},
 	{
-		"name": "Nano-Factory",
-		"production": 2,
-		"maintenance": 6,
-		"percentStatBonus": {
-			"production": 25
+		"name": "Barracks",
+		"maintenance": 1,
+		"requiredTech": "Bronze Working",
+		"uniques": [
+			"New [Military] units start with [15] XP [in this city]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Ikanda",
+		"uniqueTo": "Zulu",
+		"replaces": "Barracks",
+		"maintenance": 1,
+		"requiredTech": "Bronze Working",
+		"uniques": [
+			"New [Military] units start with [15] XP [in this city]",
+			"Destroyed when the city is captured",
+			"All newly-trained [Sword] units [in this city] receive the [Buffalo Horns I] promotion",
+			"All newly-trained [Mounted] units [in this city] receive the [Buffalo Horns I] promotion"
+		]
+	},
+	{
+		"name": "Krepost",
+		"uniqueTo": "Russia",
+		"replaces": "Barracks",
+		"maintenance": 2,
+		"requiredTech": "Bronze Working",
+		"uniques": [
+			"[+1 Food] from [Tundra] tiles [in this city]",
+			"[+1 Food] from [Snow] tiles [in this city]",
+			"[-20]% Culture cost of natural border growth [in this city]",
+			"[-25]% Gold cost of acquiring tiles [in this city]",
+			"New [Military] units start with [15] XP [in this city]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Vo Khi",
+		"uniqueTo": "Vietnam",
+		"replaces": "Barracks",
+		"maintenance": 1,
+		"requiredTech": "Bronze Working",
+		"uniques": [
+			"New [Military] units start with [15] XP [in this city]",
+			"All newly-trained [relevant] units [in this city] receive the [Woodsman] promotion",
+			"[+1 Culture] from [Marsh] tiles [in this city]",
+			"[+1 Culture] from [Jungle] tiles [in this city]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Armory",
+		"maintenance": 2,
+		"requiredTech": "Steel",
+		"requiredBuilding": "Barracks",
+		"uniques": [
+			"New [Military] units start with [15] XP [in this city]",
+			"[+25]% Production when constructing [Military] units [in this city]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Military Academy",
+		"maintenance": 4,
+		"specialistSlots": {
+			"General": 1
 		},
-		"requiredTech": "Nanotechnology",
-		"requiredBuilding": "Factory",
+		"requiredTech": "Military Science",
+		"requiredBuilding": "Armory",
 		"uniques": [
-			"Consumes [8] [Power]",
-			"Provides [2] [Composites]"
+			"New [Military] units start with [15] XP [in this city]",
+			"[+25]% Production when constructing [Military] units [in this city]",
+			"Destroyed when the city is captured"
 		]
 	},
 	{
-		"name": "Composite Factory",
-		"cost": 4000,
-		"production": 2,
-		"maintenance": 6,
+		"name": "Walls",
+		"cityStrength": 5,
+		"cityHealth": 60,
+		"requiredTech": "Masonry",
 		"uniques": [
-			"Consumes [16] [Power]",
-			"Provides [8] [Composites]",
-			"Only available <if [EP-Cyber Engineering] is constructed>"
+			"Destroyed when the city is captured"
 		]
 	},
 	{
-		"name": "SM Composite Factory",
-		"cost": 8000,
-		"production": 2,
-		"maintenance": 15,
-		"requiredTech": "Stealth",
+		"name": "Walls of Babylon",
+		"uniqueTo": "Babylon",
+		"replaces": "Walls",
+		"cost": 65,
+		"cityStrength": 6,
+		"cityHealth": 120,
+		"culture": 2,
+		"requiredTech": "Masonry",
 		"uniques": [
-			"Consumes [36] [Power]",
-			"Provides [2] [SM Composites]"
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Castle",
+		"cityStrength": 7,
+		"cityHealth": 30,
+		"specialistSlots": {
+			"General": 1
+		},
+		"requiredTech": "Chivalry",
+		"requiredBuilding": "Walls",
+		"uniques": [
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Mughal Fort",
+		"uniqueTo": "India",
+		"replaces": "Castle",
+		"cost": 150,
+		"cityStrength": 7,
+		"cityHealth": 30,
+		"culture": 2,
+		"specialistSlots": {
+			"General": 1
+		},
+		"requiredTech": "Chivalry",
+		"requiredBuilding": "Walls",
+		"uniques": [
+			"[+1 Gold] [in this city] <after discovering [Flight]>",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Arsenal",
+		"cost": 300,
+		"cityStrength": 9,
+		"cityHealth": 30,
+		"requiredTech": "Metallurgy",
+		"requiredBuilding": "Castle",
+		"uniques": [
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Military Base",
+		"cityStrength": 12,
+		"cityHealth": 30,
+		"requiredTech": "Replaceable Parts",
+		"requiredBuilding": "Arsenal",
+		"uniques": [
+			"Destroyed when the city is captured"
 		]
 	},
 	{
@@ -2815,6 +2853,43 @@
 			"Consumes [24] [Power]",
 			"[-25]% growth [in this city]",
 			"Never destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Composite Factory",
+		"cost": 4000,
+		"production": 2,
+		"maintenance": 6,
+		"uniques": [
+			"Consumes [16] [Power]",
+			"Provides [8] [Composites]",
+			"Only available <if [EP-Cyber Engineering] is constructed>"
+		]
+	},
+	{
+		"name": "SM Composite Factory",
+		"cost": 8000,
+		"production": 2,
+		"maintenance": 15,
+		"requiredTech": "Stealth",
+		"uniques": [
+			"Consumes [36] [Power]",
+			"Provides [2] [SM Composites]"
+		]
+	},
+	{
+		"name": "Concentration Camp",
+		"cost": 800,
+		"happiness": 2,
+		"maintenance": 5,
+		"percentStatBonus": {
+			"production": 25,
+			"gold": 25
+		},
+		"uniques": [
+			"Only available <in cities with at least [10] [Population]> <after adopting [Fascism]>",
+			"[-2] population [in this city]",
+			"Destroyed when the city is captured"
 		]
 	},
 	{
