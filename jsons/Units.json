@@ -2125,7 +2125,7 @@
 		"uniqueTo": "Mongolia",
 		"replaces": "Knight",
 		"unitType": "Mounted",
-		"movement": 5,
+		"movement": 4,
 		"strength": 15,
 		"rangedStrength": 16,
 		"range": 2,
