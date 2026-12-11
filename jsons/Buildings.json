@@ -1493,6 +1493,14 @@
         "requiredBuilding": "Granary"
     },
 	{
+		"name": "Aqueduct",
+		"maintenance": 1,
+		"requiredTech": "Engineering",
+		"uniques": [
+			"[40]% Food is carried over after population increases [in this city]"
+		]
+	},
+	{
         "name": "Greenhouse",
         "cost": 100,
         "food": 2,
@@ -1965,6 +1973,14 @@
 		"happiness": 2,
 		"maintenance": 1,
 		"requiredTech": "Construction"
+	},
+	{
+		"name": "Theatre",
+		"happiness": 3,
+		"hurryCostModifier": 10,
+		"maintenance": 2,
+		"requiredTech": "Printing Press",
+		"requiredBuilding": "Colosseum"
 	},
     {
         "name": "Small Park",
@@ -2440,6 +2456,30 @@
 		]
 	},
 	{
+		"name": "Mint",
+		"maintenance": 0,
+		"requiredNearbyImprovedResources": [
+			"Gold Ore",
+			"Silver"
+		],
+		"requiredTech": "Currency",
+		"uniques": [
+			"[+2 Gold] from [Gold Ore] tiles [in this city]",
+			"[+2 Gold] from [Silver] tiles [in this city]"
+		],
+	},
+	{
+		"name": "Market",
+		"gold": 2,
+		"percentStatBonus": {
+			"gold": 25
+		},
+		"specialistSlots": {
+			"Merchant": 1
+		},
+		"requiredTech": "Currency"
+	},
+	{
 		"name": "Bazaar",
 		"uniqueTo": "Arabia",
 		"replaces": "Market",
@@ -2854,6 +2894,13 @@
 			"[-25]% growth [in this city]",
 			"Never destroyed when the city is captured"
 		]
+	},
+	{
+		"name": "Garden",
+		"uniques": ["[+25]% Great Person generation [in this city]", "Must be next to [Fresh water]"],
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"requiredTech": "Theology"
 	},
 	{
 		"name": "Composite Factory",
