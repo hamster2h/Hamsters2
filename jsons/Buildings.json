@@ -3305,10 +3305,9 @@
 		"uniques": [
 			"Comment [Atomic Perk]",
 			"Comment [Enables construction of [Spaceship Factories]]",
-			"[4] free [SSKE Strike] units appear",
+			"[2] free [SSKE Strike] units appear",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [2] [Engineer Perk]",
-			"Consumes [2] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
