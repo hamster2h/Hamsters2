@@ -1476,7 +1476,6 @@
 	{
 		"name": "Railguns",
 		"uniques": [
-			"[+25]% Strength <when attacking>",
 			"[+7] Range <for [Battleship] units>",
 			"[+4] Range <for [Missile Cruiser] units>"
 		]
