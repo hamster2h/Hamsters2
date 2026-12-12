@@ -20,6 +20,10 @@
         "SS Engine",
         "SS Stasis Chamber"
     ],
+    "victoriesToRemove": [
+        "Time",
+        "Domination"
+    ]
     "uniques": [
         "Allow raze capital",
         "Allow raze holy city",
