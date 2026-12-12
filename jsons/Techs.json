@@ -863,6 +863,10 @@
 					"Automation",
 					"Lasers"
 				],
+				"uniques": [
+					"All newly-trained [Battleship] units [in all cities] receive the [Railguns] promotion",
+					"All newly-trained [Missile Cruiser] units [in all cities] receive the [Railguns] promotion"
+				],
 				"quote": "'The release of atomic energy has not created a new problem. It has readily made more urgent the necessity of solving an existing one.' - Albert Einstein"
 			}
 		]
