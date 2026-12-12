@@ -604,8 +604,8 @@
 		"movement": 4,
 		"strength": 40,
 		"rangedStrength": 60,
-		"interceptRange": 3,
-		"range": 3,
+		"interceptRange": 4,
+		"range": 4,
 		"cost": 6000,
 		"requiredTech": "Rocketry",
 		"upgradesTo": "Hover-SAM",
@@ -631,8 +631,8 @@
 		"movement": 4,
 		"strength": 60,
 		"rangedStrength": 80,
-		"interceptRange": 4,
-		"range": 4,
+		"interceptRange": 5,
+		"range": 5,
 		"cost": 8000,
 		"requiredTech": "Terraforming",
 		"uniques": [
@@ -1203,7 +1203,6 @@
 			"[75]% chance to intercept air attacks <after discovering [Ballistics]>",
 			"[1] additional attacks per turn",
 			"Can move after attacking",
-			"[+7] Range <after discovering [Nuclear Fusion]>",
 			"Never appears as a Barbarian unit"
 		],
 		"promotions": [
@@ -1221,7 +1220,7 @@
 		"strength": 100,
 		"rangedStrength": 100,
 		"range": 4,
-		"interceptRange": 4,
+		"interceptRange": 6,
 		"cost": 14000,
 		"requiredTech": "Robotics",
 		"uniques": [
@@ -1230,12 +1229,11 @@
 			"Consumes [1] [Oil] <before discovering [Particle Physics]>",
 			"Consumes [2] [Aluminum]",
 			"Comment [+33% Strength to some adjacent Units vs Aircraft Units]",
-			"[+2] Sight",
+			"[+3] Sight",
 			"[95]% chance to intercept air attacks",
 			"[3] extra interceptions may be made per turn",
 			"[+700]% Strength <vs [Aircraft] units>",
 			"[+700]% Strength <vs [Helicopter] units>",
-			"[+4] Range <after discovering [Nuclear Fusion]>",
 			"Can see invisible [Water] units",
 			"[+100]% Strength <vs [Submarine] units>",
 			"Never appears as a Barbarian unit"
