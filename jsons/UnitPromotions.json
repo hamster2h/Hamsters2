@@ -1286,8 +1286,8 @@
 	{
 		"name": "Ngao Kongo",
 		"uniques": [
-			"Invisible to others <when [Wounded]>",
-			"[-10]% Strength <when [Wounded]>"
+			"Invisible to others <when [Wounded]>"
+			//"[-10]% Strength <when [Wounded]>"
 		]
 	},
     {
