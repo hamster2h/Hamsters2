@@ -1474,6 +1474,14 @@
 		]
 	},
 	{
+		"name": "Railguns",
+		"uniques": [
+			"[+25]% Strength <when attacking>",
+			"[+7] Range <for [Battleship] units>",
+			"[+4] Range <for [Missile Cruiset] units>"
+		]
+	},
+	{
 		"name": "Tactical Bomber",
 		"uniques": [
 			"[-2] Range",
