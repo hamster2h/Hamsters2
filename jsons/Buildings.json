@@ -10,8 +10,7 @@
 		"requiredTech": "Metal Casting",
 		"uniques": [
 			"[+1 Culture] from [Tundra] tiles [in this city]",
-			"[+1 Culture] from [Snow] tiles [in this city]",
-			"Destroyed when the city is captured"
+			"[+1 Culture] from [Snow] tiles [in this city]"
 		]
 	},
 	{
@@ -35,10 +34,7 @@
 			"Artist": 2
 		},
 		"requiredTech": "Acoustics",
-		"requiredBuilding": "Amphitheater",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
+		"requiredBuilding": "Amphitheater"
 	},
 	{
 		"name": "Floating Gardens",
@@ -81,13 +77,12 @@
 	{
 		"name": "Chocolatier",
 		"uniqueTo": "Belgium",
-		"gold": 5,
+		"gold": 7,
 		"happiness": 2,
-		"maintenance": 1,
+		"maintenance": 3,
 		"requiredTech": "Guilds",
 		"uniques": [
-			"Provides [1] [Pralines]",
-			"Destroyed when the city is captured"
+			"Provides [1] [Pralines]"
 		]
 	},
 	{
@@ -106,7 +101,7 @@
 	{
         "name": "Constabulary",
         "cost": 160,
-        "maintenance": 1,
+        "maintenance": 3,
 		"requiredTech": "Banking",
         "uniques": [
 			"Only available <when espionage is enabled>",
@@ -118,7 +113,7 @@
 		"uniqueTo": "Australia",
 		"replaces": "Constabulary",
 		"cost": 160,
-		"maintenance": 1,
+		"maintenance": 3,
 		"percentStatBonus": {
 			"gold": 10,
 			"production": 10
@@ -131,7 +126,7 @@
 	{
         "name": "Police Station",
         "cost": 300,
-        "maintenance": 1,
+        "maintenance": 5,
 		"requiredTech": "Electricity",
 		"requiredBuilding": "Constabulary",
         "uniques": [
@@ -139,32 +134,6 @@
 			"[-20]% enemy spy effectiveness [in this city]"
 		]
     },
-	{
-		"name": "Candi",
-		"uniqueTo": "Indonesia",
-		"replaces": "Garden",
-		"cost": 120,
-		"faith": 8,
-		"culture": 2,
-		"maintenance": 1,
-		"requiredTech": "Theology",
-		"uniques": [
-			"[+25]% Great Person generation [in this city]"
-		]
-	},
-	{
-		"name": "Baray",
-		"uniqueTo": "Khmer",
-		"replaces": "Garden",
-		"cost": 120,
-		"maintenance": 1,
-		"requiredTech": "Drama and Poetry",
-		"uniques": [
-			"[10]% Food is carried over after population increases [in this city]",
-			"[+2 Food, +2 Faith] <after discovering [Drama and Poetry]>",
-			"[+25]% Great Person generation [in this city]"
-		]
-	},
 	{
 		"name": "Circus Maximus",
 		"isNationalWonder": true,
@@ -1264,7 +1233,7 @@
 	{
 		"name": "Forge",
 		"production": 2,
-		"maintenance": 1,
+		"maintenance": 2,
 		"uniques": [
 			"[+1 Production] from [Iron] tiles [in this city]",
 			"[+1 Production] from [Copper] tiles [in this city]",
@@ -1416,7 +1385,7 @@
 		"name": "Recycling Center",
 		"production": 2,
 		"happiness": -6,
-		"maintenance": 2,
+		"maintenance": 4,
 		"percentStatBonus": {
 			"production": 5,
 		},
@@ -1428,7 +1397,7 @@
 	},
 	{
 		"name": "Nano-Factory",
-		"production": 2,
+		"production": 15,
 		"maintenance": 8,
 		"percentStatBonus": {
 			"production": 25
@@ -1460,6 +1429,7 @@
 	{
 		"name": "Branch Office",
 		"cost": 800,
+		"maintenance": 2,
 		"uniques": [
 			"Consumes [1] [Power]",
 			"Must have an owned [Industry] within [6] tiles",
@@ -1486,6 +1456,7 @@
         "food": 2,
         "happiness": 2,
         "gold": 2,
+		"maintenance": 2,
         "specialistSlots": {
 			"Merchant": 1
 		},
@@ -1497,6 +1468,7 @@
 		"maintenance": 1,
 		"requiredTech": "Engineering",
 		"uniques": [
+			"[+10]% growth [in this city]",
 			"[40]% Food is carried over after population increases [in this city]"
 		]
 	},
@@ -1520,16 +1492,16 @@
 		"requiredTech": "Mining",
         "uniques": [
 			"[+1 Food] from [Mountain] tiles [in this city]",
-			"[+1 Food] from [Hill] tiles [in this city] <after discovering [Engineering]>",
-			"[+1 Food] from [Forest] tiles [in this city] <after discovering [Civil Service]>",
-			"[+1 Food] from [Jungle] tiles [in this city] <after discovering [Education]>"
+			"[+1 Food] from [Hill] tiles [in this city]",
+			"[+1 Food] from [Forest] tiles [in this city]",
+			"[+1 Food] from [Jungle] tiles [in this city]"
 		]
     },
     {
         "name": "Slaughterhouse",
         "cost": 100,
         "food": 2,
-        "maintenance": 2,
+        "maintenance": 1,
         "requiredNearbyImprovedResources": [
 			"Sheep",
 			"Deer",
@@ -1537,6 +1509,25 @@
 			"Horses"
 		],
         "requiredTech": "Animal Husbandry"
+    },
+	{
+        "name": "Smokery",
+        "cost": 100,
+        "maintenance": 2,
+        "requiredNearbyImprovedResources": [
+			"Sheep",
+			"Deer",
+			"Cattle",
+			"Horses"
+		],
+        "requiredTech": "Animal Husbandry",
+		"requiredBuilding": "Slaughterhouse",
+		"uniques": [
+			"[+1 Food] from [Sheep] tiles [in this city]",
+			"[+1 Food] from [Cattle] tiles [in this city]",
+			"[+1 Food] from [Deer] tiles [in this city]",
+			"[+1 Food] from [Horses] tiles [in this city]"
+		]
     },
 	{
 		"name": "Stable",
@@ -1621,25 +1612,6 @@
         "requiredTech": "Sailing"
     },
     {
-        "name": "Smokery",
-        "cost": 100,
-        "maintenance": 2,
-        "requiredNearbyImprovedResources": [
-			"Sheep",
-			"Deer",
-			"Cattle",
-			"Horses"
-		],
-        "requiredTech": "Animal Husbandry",
-		"requiredBuilding": "Slaughterhouse",
-		"uniques": [
-			"[+1 Food] from [Sheep] tiles [in this city]",
-			"[+1 Food] from [Cattle] tiles [in this city]",
-			"[+1 Food] from [Deer] tiles [in this city]",
-			"[+1 Food] from [Horses] tiles [in this city]"
-		]
-    },
-    {
         "name": "Icehouse",
         "cost": 200,
         "maintenance": 2,
@@ -1715,7 +1687,7 @@
 	{
 		"name": "Medical Lab",
 		"cost": 500,
-		"maintenance": 3,
+		"maintenance": 6,
 		"requiredTech": "Pharmaceuticals",
 		"requiredBuilding": "Hospital",
 		"uniques": [
@@ -1727,9 +1699,7 @@
 	{
 		"name": "Bio Facility",
 		"cost": 2000,
-		"percentStatBonus": {
-			"food": 25
-		},
+		"maintenance": 10,
 		"uniques": [
 			"Consumes [1] [Power]",
 			"Only available <if [EP-Genetic Engineering] is constructed>",
@@ -1739,7 +1709,7 @@
 	{
 		"name": "Lighthouse",
 		"cost": 75,
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Optics",
 		"uniques": [
 			"Must be next to [Coast]",
@@ -1750,8 +1720,8 @@
 	},
     {
         "name": "Desalination Plant",
-        "cost": 150,
-		"maintenance": 2,
+        "cost": 125,
+		"maintenance": 3,
 		"requiredTech": "Bronze Working",
         "uniques": [
 			"Must be next to [Coast]",
@@ -1761,7 +1731,7 @@
     },
 	{
         "name": "Brine Processing Plant",
-        "cost": 150,
+        "cost": 125,
 		"maintenance": 4,
         "requiredTech": "Bronze Working",
 		"requiredBuilding": "Desalination Plant",
@@ -1774,8 +1744,9 @@
 	{
 		"name": "Harbor",
 		"cost": 120,
-		"gold": 1,
+		"gold": 3,
 		"food": 2,
+		"production": 2,
 		"maintenance": 5,
 		"requiredTech": "Optics",
 		"uniques": [
@@ -1791,8 +1762,9 @@
 		"uniqueTo": "Portugal",
 		"replaces": "Harbor",
 		"cost": 120,
-		"gold": 1,
+		"gold": 3,
 		"food": 2,
+		"production": 2,
 		"maintenance": 3,
 		"requiredTech": "Optics",
 		"uniques": [
@@ -1806,9 +1778,10 @@
 	},
 	{
 		"name": "Seaport",
-		"gold": 2,
+		"gold": 6,
 		"food": 4,
-		"maintenance": 4,
+		"production": 4,
+		"maintenance": 10,
 		"requiredTech": "Navigation",
 		"requiredBuilding": "Harbor",
 		"uniques": [
@@ -1821,14 +1794,17 @@
         "name": "Shipyard",
         "cost": 200,
 		"gold": 2,
-		"production": 4,
+		"production": 6,
         "maintenance": 12,
         "requiredTech": "Sailing",
         "uniques": [
 			"Must be next to [Coast]",
 			"[+1 Production] from [Lumber mill] tiles [in this city] <before discovering [Combustion]>",
 			"[+1 Production] from [Industry] tiles [in this city]",
-			"[+2 Production] from [Industrial Complex] tiles [in this city]"
+			"[+2 Production] from [Industrial Complex] tiles [in this city]",
+			"[+1 Production, +1 Gold] from [Supply Route] tiles [in this city]",
+			"[+2 Production] from [Manufactory] tiles [in this city]",
+			"[+2 Science] from [Academy] tiles [in this city]"
 		]
     },
 	{
@@ -1920,6 +1896,7 @@
 		"faith": 1,
 		"culture": 3,
 		"happiness": 1,
+		"maintenance": 2,
 		"specialistSlots": {
 			"Artist": 1
 		},
@@ -1929,23 +1906,12 @@
 		]
 	},
 	{
-		"name": "Monastery",
-		"cost": 0,
-		"culture": 2,
-		"faith": 2,
-		"uniques": [
-			"Unbuildable",
-			"Only available <when religion is enabled>",
-			"[+1 Culture, +1 Faith] from [Wine] tiles [in this city]",
-			"[+1 Culture, +1 Faith] from [Incense] tiles [in this city]"
-		]
-	},
-	{
 		"name": "Mosque",
 		"cost": 0,
 		"culture": 2,
 		"faith": 3,
 		"happiness": 1,
+		"maintenance": 2,
 		"uniques": [
 			"Unbuildable",
 			"Only available <when religion is enabled>"
@@ -1957,11 +1923,25 @@
 		"culture": 2,
 		"faith": 2,
 		"happiness": 2,
+		"maintenance": 2,
 		"uniques": [
 			"Unbuildable",
 			"Only available <when religion is enabled>"
 		]
 	}
+	{
+		"name": "Monastery",
+		"cost": 0,
+		"culture": 2,
+		"faith": 2,
+		"maintenance": 1,
+		"uniques": [
+			"Unbuildable",
+			"Only available <when religion is enabled>",
+			"[+1 Culture, +1 Faith] from [Wine] tiles [in this city]",
+			"[+1 Culture, +1 Faith] from [Incense] tiles [in this city]"
+		]
+	},
 	{
 		"name": "Courthouse",
 		"maintenance": 4,
@@ -1975,6 +1955,7 @@
 	{
 		"name": "Circus",
 		"happiness": 2,
+		"maintenance": 2,
 		"requiredTech": "Trapping",
 		"requiredNearbyImprovedResources": [
 			"Ivory",
@@ -1984,13 +1965,12 @@
 	{
 		"name": "Colosseum",
 		"happiness": 2,
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Construction"
 	},
 	{
 		"name": "Theatre",
 		"happiness": 3,
-		"hurryCostModifier": 10,
 		"maintenance": 2,
 		"requiredTech": "Printing Press",
 		"requiredBuilding": "Colosseum"
@@ -2000,7 +1980,7 @@
         "cost": 50,
         "happiness": 1,
 		"culture": 2,
-        "maintenance": 4,
+        "maintenance": 1,
         "requiredTech": "Horseback Riding"
     },
 	{
@@ -2008,7 +1988,7 @@
         "cost": 200,
         "happiness": 2,
 		"culture": 4,
-        "maintenance": 6,
+        "maintenance": 2,
         "requiredTech": "Horseback Riding"
     },
 	{
@@ -2016,7 +1996,7 @@
         "cost": 600,
         "happiness": 4,
 		"culture": 12,
-        "maintenance": 10,
+        "maintenance": 4,
         "requiredTech": "Horseback Riding"
     },
     {
@@ -2064,7 +2044,7 @@
         "name": "Mountain Resort",
         "cost": 400,
         "happiness": 4,
-        "maintenance": 2,
+        "maintenance": 3,
 		"requiredTech": "Railroads",
         "uniques": [
 			"Must be next to [Mountain]"
@@ -2157,7 +2137,7 @@
     },
 	{
 		"name": "Library",
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Writing",
 		"uniques": [
 			"[+1 Science] per [2] population [in this city]"
@@ -2168,7 +2148,7 @@
 		"uniqueTo": "Assyria",
 		"replaces": "Library",
 		"culture": 2,
-		"maintenance": 2,
+		"maintenance": 3,
 		"requiredTech": "Writing",
 		"uniques": [
 			"[+1 Science] per [1] population [in this city]",
@@ -2179,7 +2159,7 @@
 		"name": "Paper Maker",
 		"uniqueTo": "China",
 		"cost": 250,
-		"maintenance": 2,
+		"maintenance": 4,
 		"percentStatBonus": {
 			"science": 15
 		},
@@ -2190,7 +2170,7 @@
 	},
 	{
 		"name": "University",
-		"maintenance": 2,
+		"maintenance": 8,
 		"percentStatBonus": {
 			"science": 33
 		},
@@ -2209,7 +2189,7 @@
 		"science": 2,
 		"culture": 4,
 		"faith": 4,
-		"maintenance": 2,
+		"maintenance": 5,
 		"percentStatBonus": {
 			"science": 25
 		},
@@ -2225,7 +2205,7 @@
 	},
 	{
 		"name": "Observatory",
-		"maintenance": 6,
+		"maintenance": 8,
 		"percentStatBonus": {
 			"science": 50
 		},
@@ -2237,9 +2217,9 @@
 	},
 	{
 		"name": "Public School",
-		"maintenance": 4,
+		"maintenance": 5,
 		"requiredTech": "Scientific Theory",
-		"requiredBuilding": "University",
+		"requiredBuilding": "Library",
 		"uniques": [
 			"[+1 Science] per [2] population [in this city]"
 		]
@@ -2247,7 +2227,7 @@
 	{
 		"name": "Research Lab",
 		"science": 4,
-		"maintenance": 5,
+		"maintenance": 10,
 		"percentStatBonus": {
 			"science": 25
 		},
@@ -2255,7 +2235,7 @@
 			"Scientist": 1
 		},
 		"requiredTech": "Plastics",
-		"requiredBuilding": "Public School",
+		"requiredBuilding": "University",
 		"uniques": [
 			"Consumes [1] [Power]"
 		]
@@ -2313,12 +2293,9 @@
 	},
 	{
 		"name": "Monument",
-		"culture": 2,
 		"cost": 40,
-		"maintenance": 1,
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
+		"culture": 2,
+		"maintenance": 1
 	},
 	{
 		"name": "Stele",
@@ -2338,34 +2315,28 @@
 		"faith": 1,
 		"science": 1,
 		"culture": 4,
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Pottery"
 	},
 	{
 		"name": "Amphitheater",
 		"culture": 3,
+		"maintenance": 2,
 		"specialistSlots": {
 			"Artist": 1
 		},
-		"maintenance": 2,
-		"requiredBuilding": "Monument",
 		"requiredTech": "Drama and Poetry",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
+		"requiredBuilding": "Monument"
 	},
 	{
 		"name": "Opera House",
 		"culture": 4,
-		"maintenance": 2,
+		"maintenance": 5,
 		"specialistSlots": {
-			"Artist": 1
+			"Artist": 2
 		},
-		"requiredBuilding": "Amphitheater",
 		"requiredTech": "Acoustics",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
+		"requiredBuilding": "Amphitheater"
 	},
 	{
 		"name": "Ceilidh Hall",
@@ -2373,7 +2344,7 @@
 		"replaces": "Opera House",
 		"culture": 5,
 		"happiness": 2,
-		"maintenance": 2,
+		"maintenance": 4,
 		"specialistSlots": {
 			"Artist": 2
 		},
@@ -2389,7 +2360,7 @@
 		"replaces": "Opera House",
 		"culture": 4,
 		"happiness": 2,
-		"maintenance": 2,
+		"maintenance": 4,
 		"specialistSlots": {
 			"Artist": 1
 		},
@@ -2402,15 +2373,12 @@
 	{
 		"name": "Museum",
 		"culture": 5,
-		"maintenance": 5,
+		"maintenance": 7,
 		"specialistSlots": {
-			"Artist": 2
+			"Artist": 3
 		},
 		"requiredTech": "Archaeology",
-		"requiredBuilding": "Opera House",
-		"uniques": [
-			"Destroyed when the city is captured"
-		]
+		"requiredBuilding": "Monument"
 	},
 	{
 		"name": "History Museum",
@@ -2420,6 +2388,7 @@
 		"percentStatBonus": {
 			"culture": 25
 		},
+		"requiredBuilding": "Monument",
 		"uniques": [
 			"Only available <if [AP-Museum Host] is constructed>",
 			"Consumes [2] [Fossil]",
@@ -2438,7 +2407,6 @@
 			"culture": 25
 		},
 		"requiredTech": "Radio",
-		"requiredBuilding": "Museum",
 		"uniques": [
 			"Consumes [1] [Power]",
 			"Destroyed when the city is captured"
@@ -2458,13 +2426,14 @@
 		"requiredTech": "Globalization",
 		"requiredBuilding": "Broadcast Tower",
 		"uniques": [
-			"Consumes [2] [Power]",
+			"Consumes [1] [Power]",
 			"Destroyed when the city is captured"
 		]
 	},
 	{
 		"name": "International Pass",
 		"cost": 600,
+		"maintenance": 1,
 		"uniques": [
 			"Only available <if [AP-World Tour] is constructed>",
 			"[+3 Culture, +1 Gold] from [Concert Venue] tiles [in this city]",
@@ -2473,11 +2442,9 @@
 	},
 	{
 		"name": "Mint",
-		"maintenance": 0,
-		"requiredNearbyImprovedResources": [
-			"Gold Ore",
-			"Silver"
-		],
+		"gold": 1,
+		"production": 1,
+		"maintenance": 3,
 		"requiredTech": "Currency",
 		"uniques": [
 			"[+2 Gold] from [Gold Ore] tiles [in this city]",
@@ -2486,7 +2453,8 @@
 	},
 	{
 		"name": "Market",
-		"gold": 2,
+		"gold": 4,
+		"maintenance": 2,
 		"percentStatBonus": {
 			"gold": 25
 		},
@@ -2499,7 +2467,8 @@
 		"name": "Bazaar",
 		"uniqueTo": "Arabia",
 		"replaces": "Market",
-		"gold": 2,
+		"gold": 5,
+		"maintenance": 2,
 		"percentStatBonus": {
 			"gold": 25
 		},
@@ -2515,25 +2484,8 @@
 	},
 	{
 		"name": "Bank",
-		"gold": 2,
-		"percentStatBonus": {
-			"gold": 25
-		},
-		"specialistSlots": {
-			"Merchant": 1
-		},
-		"requiredTech": "Banking",
-		"requiredBuilding": "Market",
-		"uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]"
-		]
-	},
-	{
-		"name": "Satrap's Court",
-		"uniqueTo": "Persia",
-		"replaces": "Bank",
-		"gold": 3,
-		"happiness": 2,
+		"gold": 6,
+		"maintenance": 4,
 		"percentStatBonus": {
 			"gold": 25
 		},
@@ -2543,7 +2495,26 @@
 		"requiredTech": "Banking",
 		"requiredBuilding": "Market",
 		"uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]",
+			"[+10]% Production when constructing [Military] units [in this city]"
+		]
+	},
+	{
+		"name": "Satrap's Court",
+		"uniqueTo": "Persia",
+		"replaces": "Bank",
+		"gold": 3,
+		"happiness": 2,
+		"maintenance": 5,
+		"percentStatBonus": {
+			"gold": 25
+		},
+		"specialistSlots": {
+			"Merchant": 2
+		},
+		"requiredTech": "Banking",
+		"requiredBuilding": "Market",
+		"uniques": [
+			"[+10]% Production when constructing [Military] units [in this city]",
 			"[+1 Gold, +1 Culture] from each Trade Route"
 		]
 	},
@@ -2553,6 +2524,7 @@
 		"replaces": "Bank",
 		"cost": 100,
 		"gold": 2,
+		"maintenance": 3,
 		"percentStatBonus": {
 			"gold": 35
 		},
@@ -2562,7 +2534,7 @@
 		"requiredTech": "Banking",
 		"requiredBuilding": "Market",
 		"uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]"
+			"[+10]% Production when constructing [Military] units [in this city]"
 		]
 	},
 	{
@@ -2570,24 +2542,26 @@
 		"uniqueTo": "Germany",
         "replaces": "Bank",
 		"cost": 150,
-        "gold": 2,
+        "gold": 7,
+		"maintenance": 4,
         "percentStatBonus": {
 			"gold": 25
 		},
         "specialistSlots": {
-			"Merchant": 1
+			"Merchant": 2
 		},
 		"requiredTech": "Guilds",
 		"requiredBuilding": "Market",
         "uniques": [
-			"[+25]% Production when constructing [Military] units [in this city]",
+			"[+10]% Production when constructing [Military] units [in this city]",
 			"[+25]% Production when constructing [Production] buildings [in this city]",
 			"[+1 Gold] from each Trade Route"
 		]
     },
 	{
 		"name": "Stock Exchange",
-		"gold": 4,
+		"gold": 8,
+		"maintenance": 3,
 		"percentStatBonus": {
 			"gold": 10
 		},
@@ -2602,19 +2576,18 @@
 	},
 	{
 		"name": "Hydro Plant",
-		"cost": 360,
-		"maintenance": 3,
+		"maintenance": 6,
 		"requiredTech": "Electricity",
 		"uniques": [
 			"Must be on [River]",
 			"Provides [3] [Power]",
 			"Provides [3] [Power] <if [Electrical Corporation] is constructed>",
-			"[+1 Production] from [River] tiles [in this city]"
+			"[+2 Production] from [River] tiles [in this city]"
 		]
 	},
 	{
 		"name": "Electrical Grid",
-		"cost": 500,
+		"maintenance": 5,
 		"requiredTech": "Infrastructure",
 		"uniques": [
 			"Provides [4] [Power]",
@@ -2627,7 +2600,7 @@
 		"name": "Coal Plant",
 		"cost": 720,
 		"happiness": -10,
-		"maintenance": 4,
+		"maintenance": 5,
 		"requiredTech": "Electricity",
 		"uniques": [
 			"Consumes [2] [Coal] <before discovering [Particle Physics]>",
@@ -2661,7 +2634,7 @@
 	},
 	{
 		"name": "Barracks",
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Bronze Working",
 		"uniques": [
 			"New [Military] units start with [15] XP [in this city]",
@@ -2672,7 +2645,7 @@
 		"name": "Ikanda",
 		"uniqueTo": "Zulu",
 		"replaces": "Barracks",
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Bronze Working",
 		"uniques": [
 			"New [Military] units start with [15] XP [in this city]",
@@ -2700,7 +2673,7 @@
 		"name": "Vo Khi",
 		"uniqueTo": "Vietnam",
 		"replaces": "Barracks",
-		"maintenance": 1,
+		"maintenance": 3,
 		"requiredTech": "Bronze Working",
 		"uniques": [
 			"New [Military] units start with [15] XP [in this city]",
@@ -2712,7 +2685,7 @@
 	},
 	{
 		"name": "Armory",
-		"maintenance": 2,
+		"maintenance": 4,
 		"requiredTech": "Steel",
 		"requiredBuilding": "Barracks",
 		"uniques": [
@@ -2723,7 +2696,7 @@
 	},
 	{
 		"name": "Military Academy",
-		"maintenance": 4,
+		"maintenance": 10,
 		"specialistSlots": {
 			"General": 1
 		},
@@ -2739,6 +2712,7 @@
 		"name": "Walls",
 		"cityStrength": 5,
 		"cityHealth": 60,
+		"maintenance": 1,
 		"requiredTech": "Masonry",
 		"uniques": [
 			"Destroyed when the city is captured"
@@ -2749,9 +2723,10 @@
 		"uniqueTo": "Babylon",
 		"replaces": "Walls",
 		"cost": 65,
-		"cityStrength": 6,
-		"cityHealth": 120,
 		"culture": 2,
+		"cityStrength": 6,
+		"cityHealth": 80,
+		"maintenance": 1,
 		"requiredTech": "Masonry",
 		"uniques": [
 			"Destroyed when the city is captured"
@@ -2760,7 +2735,8 @@
 	{
 		"name": "Castle",
 		"cityStrength": 7,
-		"cityHealth": 30,
+		"cityHealth": 100,
+		"maintenance": 4,
 		"specialistSlots": {
 			"General": 1
 		},
@@ -2775,9 +2751,10 @@
 		"uniqueTo": "India",
 		"replaces": "Castle",
 		"cost": 150,
-		"cityStrength": 7,
-		"cityHealth": 30,
 		"culture": 2,
+		"cityStrength": 7,
+		"cityHealth": 100,
+		"maintenance": 5,
 		"specialistSlots": {
 			"General": 1
 		},
@@ -2792,7 +2769,8 @@
 		"name": "Arsenal",
 		"cost": 300,
 		"cityStrength": 9,
-		"cityHealth": 30,
+		"cityHealth": 60,
+		"maintenance": 6,
 		"requiredTech": "Metallurgy",
 		"requiredBuilding": "Castle",
 		"uniques": [
@@ -2802,7 +2780,8 @@
 	{
 		"name": "Military Base",
 		"cityStrength": 12,
-		"cityHealth": 30,
+		"cityHealth": 230,
+		"maintenance": 15,
 		"requiredTech": "Replaceable Parts",
 		"requiredBuilding": "Arsenal",
 		"uniques": [
@@ -2811,13 +2790,14 @@
 	},
 	{
 		"name": "Defense Complex",
-		"cost": 850,
-		"cityStrength": 24,
-		"cityHealth": 50,
+		"cost": 1250,
+		"cityStrength": 25,
+		"cityHealth": 200,
+		"maintenance": 20,
 		"requiredTech": "Combined Arms",
 		"requiredBuilding": "Military Base",
 		"uniques": [
-			"Consumes [1] [Power]",
+			"Consumes [2] [Power]",
 			"Destroyed when the city is captured"
 		]
 	},
@@ -2826,7 +2806,7 @@
 		"cost": 2240,
 		"cityStrength": 25,
 		"cityHealth": 50,
-		"maintenance": 6,
+		"maintenance": 8,
 		"uniques": [
 			"Only available <if [MP-Desalination] is constructed>",
 			"Consumes [2] [Power]",
@@ -2839,7 +2819,7 @@
 		"name": "Bomb Shelter",
 		"cost": 400,
 		"cityStrength": 30,
-		"cityHealth": 60,
+		"cityHealth": 120,
 		"maintenance": 1,
 		"requiredTech": "Atomic Theory",
 		"uniques": [
@@ -2850,14 +2830,15 @@
 	},
 	{
 		"name": "Energy Barrier",
-		"cost": 3000,
-		"cityStrength": 24,
-		"cityHealth": 600,
-		"maintenance": 12,
+		"cost": 18000,
+		"cityStrength": 25,
+		"cityHealth": 4000,
+		"maintenance": 24,
 		"requiredTech": "Particle Physics",
 		"uniques": [
 			"Consumes [20] [Power]",
 			"Population loss from nuclear attacks [-25]% [in this city]",
+			"Damage to garrison from nuclear attacks [-25]% [in this city]",
 			"All newly-trained [Military] units [in this city] receive the [Energy Shield] promotion",
 			"Destroyed when the city is captured"
 		]
@@ -2867,12 +2848,39 @@
 		"maintenance": 1,
 		"requiredTech": "Theology",
 		"uniques": [
-			"[+25]% Great Person generation [in this city]",
-			"Must be next to [Fresh water]"
+			"Must be next to [Fresh water]",
+			"[+25]% Great Person generation [in this city]"
+		]
+	},
+	{
+		"name": "Candi",
+		"uniqueTo": "Indonesia",
+		"replaces": "Garden",
+		"cost": 120,
+		"faith": 8,
+		"culture": 2,
+		"maintenance": 1,
+		"requiredTech": "Theology",
+		"uniques": [
+			"[+25]% Great Person generation [in this city]"
+		]
+	},
+	{
+		"name": "Baray",
+		"uniqueTo": "Khmer",
+		"replaces": "Garden",
+		"cost": 120,
+		"maintenance": 1,
+		"requiredTech": "Drama and Poetry",
+		"uniques": [
+			"[10]% Food is carried over after population increases [in this city]",
+			"[+2 Food, +2 Faith] <after discovering [Drama and Poetry]>",
+			"[+25]% Great Person generation [in this city]"
 		]
 	},
 	{
 		"name": "Space Station",
+		"maintenance": 12,
 		"percentStatBonus": {
 			"culture": 10,
 			"science": 10,
@@ -2891,6 +2899,7 @@
 	},
 	{
 		"name": "Space Colony",
+		"maintenance": 16,
 		"percentStatBonus": {
 			"culture": 20,
 			"science": 20,
@@ -2912,7 +2921,7 @@
 		"name": "Composite Factory",
 		"cost": 4000,
 		"production": 2,
-		"maintenance": 6,
+		"maintenance": 8,
 		"uniques": [
 			"Consumes [16] [Power]",
 			"Provides [8] [Composites]",
@@ -3336,7 +3345,7 @@
 			"[+2 Production] [in all cities]",
 			"Gain a free [Free Power] [in all cities]",
 			"Only available <starting from the [Information era]>",
-			"Consumes [2] [Engineer Perk]",
+			"Consumes [1] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3347,6 +3356,7 @@
 		"uniques": [
 			"Comment [Future Perk]",
 			"Comment [Enables construction of [Bio Facilities]]",
+			"[+25]% [Food] [in all cities]",
 			"[+10]% [Gold] [in all cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Engineer Perk]",
@@ -3474,7 +3484,7 @@
 		"uniques": [
 			"Comment [Atomic Perk]",
 			"Allied City-States provide [Gold] equal to [25]% of what they produce for themselves",
-			"[+10]% [Gold] from City-States",
+			"[+50]% [Gold] from City-States",
 			"Gifts of Gold to City-States generate [25]% more Influence",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [1] [Merchant Perk]",
@@ -3501,7 +3511,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Information Perk]",
-			"[+1 Gold, +2 Culture] per [1] population [in all cities]",
+			"[+1 Gold, +2 Culture] per [2] population [in all cities]",
 			"Only available <starting from the [Information era]>",
 			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
