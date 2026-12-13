@@ -7,7 +7,7 @@
 			"Coast",
 			"Avoid [Tundra]"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Hamsky",
 
         "startIntroPart1": "...",
@@ -161,7 +161,7 @@
 			"Avoid [Tundra]",
 			"Avoid [Coast]"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Ashurbanipal",
 		
 		"startIntroPart1": "The people bow to your esteemed will, o wise and illustrious King Ashurbanipal of Assyria. Across the world, you are known as both a scholar and a warrior, and yet the legends represent merely a glimmer of your true ambition. Although your enemies cowered at the thought of your ferocity in conquest, you were most proud of your intellectual pursuits. Your thirst for knowledge led to your establishment of the royal library at Nineveh, which came to represent one of the greatest collections of ancient texts and tablets found anywhere in the world - securing your legacy as one of Assyria's greatest kings.",
@@ -274,7 +274,7 @@
 		"startBias": [
 			"Jungle"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Montezuma I",
 
         "startIntroPart1": "O divine Montezuma, your people welcome you! May your magnificence inspire all living things! The mighty Aztecs were nomads until the 12th century, when they choose to settle in the mesa central, which would later be called Mexico. Wars were frequent with other tribes to control the rich land surrounding the sacred lakes of Texcoco, Xaltocan and Zampango. In some 200 years, double-sided alliances and martial prowess made of the Aztecs the dominant power in the Central American basin, forming a mighty empire stretching from sea to sea. Alas, the empire fell under the assault of foreign devils - the Spaniards and many curses they brought with them! Wars between tribes and weaponry of doom used by the invaders made the great Aztec civilization crumble in only a few decades.",
@@ -512,7 +512,7 @@
 		"startBias": [
 			"Coast"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Dido",
 
         "startIntroPart1": "Greetings to you, revered Queen Dido, ruler of the legendary kingdom of Carthage. The great poet Virgil related your great history, how your husband Acerbas was murdered by your own brother, King Pygmalion of Tyre, to steal the treasures of your family that were rightfully yours. But you endured his pressure until you and your compatriots decided to flee and sail for new lands. The gods led you to the shores of North Africa, and with cunning diplomacy, you expanded the territory of your new home, and laid the basis for the future kingdom of Carthage.",
@@ -550,7 +550,7 @@
 		"startBias": [
 			"Forest"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Boudicca",
 
         "startIntroPart1": "May glory and honor always be upon you, Warrior Queen! In a time dominated by men, you successfully claimed the throne and the power, but also valiantly defied the mighty Roman Empire. Punished and humiliated by the hand of the Roman bloody invaders, you united your people and led a terrible revolt, to seek revenge. Many legions fell under your fierce attacks and you burned the city of London with your anger. While the Romans still kept ownership of your land after your final defeat, your actions nonetheless showed Rome that this land could never be fully conquered, making Nero himself consider to withdraw all troops and leaving Britain forever.",
@@ -1132,7 +1132,7 @@
 		"startBias": [
 			"Coast"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Oda Nobunaga",
 
         "startIntroPart1": "Lord Oda Nobunaga, ruler of Japan, the land of the Rising Sun is at your command! Through history, Japanese people lived and died with honor, proud of their rich culture of arts and letters. Years of bloody civil wars, invasions of foreign powers, wealth but also great poverty, have never altered the strong will of the Rising Sun island, as the Bushido spirit has imbued the fields of battle and the Japanese society for millenia. At the end of the 19th century, under foreign influence, your people took the path of modernity, and in a few decades, made of Japan a land of technological innovation and powerful industry, with which only few nations can compete.",
@@ -1283,7 +1283,7 @@
 		"startBias": [
 			"Avoid [Coast]"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 
 		"startIntroPart1": "The Eight Banners bow down before you, oh great Nurhaci, Brilliant Khan Who Benefits All Nations, unifier of the Manchu peoples! Under your rule, a collection of scattered Jurchen tribes were unified into a great empire! Your reign was a period of great victory and progress for the Manchu people, consisting of constantly successful campaigns against the Ming, the Koreans, the Mongols and other Jurchen tribes. Truly, no empire in East Asia could withstand the might of the Manchu! Your reign is notable for more than sheer conquest, however, with great and important leaps in Manchu culture, such as the funding of the Eight Banners and the creation of a Manchu Alphabet. And your successors would build off your great achievements, conquering the entirety of China and founding one of the greatest dynasties of all time!",
 		"startIntroPart2": "Oh, bold and noble Khan and Chieftain, the empire your actions shaped has fallen, and the Manchu have been reduced to a mere minority group in another nation’s empire. But your people call your name unto the heavens, desperate for your strong and wise leadership to lead them to glory once more! Will you ride with your Bannermen to the field of battle once more? Will you build a civilization to stand the test of time?",
@@ -1318,7 +1318,7 @@
 		"startBias": [
 			"Plains"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Genghis Khan",
 
         "startIntroPart1": "O great Temuujin, immortal leader of the mighty Mongol Empire! Your name alone was enough to make cities crumble, and the sound of the mighty Mongol cavalry to make your enemies flee! O Great Khan! Once Northern Asia united into a mighty people, producing one of the greatest armies the world has ever known, your skillful mounted archers conquered in only a few years, most of China, Eastern Asia, and even reached the gates of Europe at the West. With cunning diplomacy and brilliant warfare, you swept your enemies one after another, creating the greatest empire ever seen, reducing Roman or Greek conquests to minor achievements.",
@@ -1359,7 +1359,7 @@
 			"Coast",
 			"Snow"
 		],
-        "preferredVictoryType": "Domination",
+        "preferredVictoryType": "Total Domination",
         "personality": "Harald Hardrada",
 
         "startIntroPart1": "Harald Hardrada, the last great Viking warrior-king, your name echoes through the ages. From your early days as a mercenary in the Byzantine Empire to your rise as King of Norway, your life has been a testament to strength, cunning, and unyielding ambition. Your campaigns have set the stage for a new era of Norse dominance. The winds of fate howl through the fjords, calling you to greatness once more.",
@@ -1435,7 +1435,7 @@
 			"Plains",
 			"Avoid [Coast]"
 		],
-        "preferredVictoryType": "Domination",
+        "preferredVictoryType": "Total Domination",
         "personality": "Casimir III",
 
         "startIntroPart1": "All hail noble King Casimir the Great, protector and sovereign of the Kingdom of Poland. You ascended to the throne during a time of great turmoil, with the nation's economy in shambles and its people demoralized by the wars of your predecessor. And yet, your reign marked the beginning of a new era, with affluence and security afforded only by way of your careful governance. Among your most notable achievements, the code of laws you established gave legal authority to many of the accepted customs of the time, strengthening the nation.",
@@ -1551,7 +1551,7 @@
 			"Avoid [Tundra]",
 			"Avoid [Desert]"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
         "style": "Mediterranean",
 
 		"startIntroPart1": "The blessings of the gods be upon you, Caesar Augustus, emperor of Rome and all her holdings. Your empire was the greatest and longest lived of all in Western civilization. And your people single-handedly shaped its culture, law, art, and warfare like none other, before or since. Through years of glorious conquest, Rome came to dominate all the lands of the Mediterranean from Spain in the west to Syria in the east. And her dominion would eventually expand to cover much of England and northern Germany. Roman art and architecture still awe and inspire the world. And she remains the envy of all lesser civilizations who have followed.",
@@ -1741,7 +1741,7 @@
 		"startBias": [
 			"Avoid [Tundra]"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Askia",
 
         "startIntroPart1": "Askia, leader of the Songhai people and greatest of all, may God watch your path towards glory! Songhai was under the rule of the mighty West African state of Mali until the middle of the 14th century. Great King Sunni Ali Ber fought for independance, and showed to all Songhai's power, by conquering territories and repelling many foes who sought to destroy the rising kingdom. Ultimately, conquest of the wealthy cities of Timbuktu and Jenne made Songhai an empire with enough economic power to survive for a century, until the empire bowed down before foes with advanced technology - muskets against spearmen.",
@@ -1780,7 +1780,7 @@
 		"startBias": [
 			"Coast"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Isabella",
 
         "startIntroPart1": "Holy Isabella, envoy of God, Great Queen of Castille and León, your people celebrate you! Spain is a beautiful and ancient country, a link between Europe and Africa, one shore on the Mediterranean and the other on the mighty Atlantic Ocean. The Spanish culture had taken the best of the Christian and Muslim worlds, and was ready to dominate the world for centuries. Powerful Spanish military fleets and brave explorers found and conquered much of the New World. Exploiting a whole new continent and its riches, Spain reached a state of power few could compete with for hundreds of years.",
@@ -1895,7 +1895,7 @@
 			"Avoid [Jungle]",
 			"Avoid [Forest]"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Attila the Hun",
 
         "startIntroPart1": "Great Attila, mighty warrior and leader of the Hunnic empire, your men bow down before you. During the 5th century, you and your brother Bleda have conquered many lands, forged a mighty empire and commanded the most powerful and frightening force of antiquity. You inspired fear to the Roman Emperors themselves, who called you 'Flagellum Dei', the 'Scourge of God', as you took kingdom after kingdom in the Balkans, invaded Eastern Roman Empire, into Gaul and Northern Italy, and planned to conquer Rome itself. Your empire didn't survive long after your death, but your name and your legend have, for millenia to come.",
@@ -2011,7 +2011,7 @@
 		"startBias": [
 			"Coast"
 		],
-		"preferredVictoryType": "Domination",
+		"preferredVictoryType": "Total Domination",
 		"personality": "Suleiman I",
 
         "startIntroPart1": "O Great Sultan Suleiman, may the God bless you! You are revered for your power, wealth and generosity, and you truly deserves to be called the 'Magnificent'! The Ottoman Empire was born in Bithynia, starting as a small country in Eastern Anatolia in 12th century, then expanded to west into Anatolia. Over the next century, your people vanquished the empire of Byzantium, annexing Turkey and the Balkans, and smartly assimilating all wonders and knowledge of the Byzantine civilization. In the mid 15th century, the Ottomans added Constantinople to their empire, establishing a strategic link between Europe and the Middle East. The Empire would continue to expand for centuries reaching North Africa, Middle East and Eastern Europe at its height, but brutally disappeared in the chaos of the first world war, in early 20th century.",
@@ -2087,7 +2087,7 @@
 			"Avoid [Coast]",
 			"Avoid [Jungle]"
 		],
-        "preferredVictoryType": "Domination",
+        "preferredVictoryType": "Total Domination",
         "personality": "Shaka",
 
         "startIntroPart1": "Your people kneel before you, great warrior Shaka of the Zulu Kingdom. As you rose from a place of exile to become the true leader of the Zulus, you ushered in changes throughout the Zulu society, implementing new laws and cultural reforms that strengthened the position of your kingdom. However, it was your tenacity in the art of war that truly established your reputation, as your tactics and strategies on the battlefield forever changed the face of combat across the plains of southern Africa.",
