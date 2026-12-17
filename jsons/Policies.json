@@ -71,6 +71,7 @@
 					"[+25]% [Culture] [in all cities]",
 					"[+1 Food, +1 Science] from [Snow] tiles [in all cities]",
 					"[+1 Production, +1 Science] from [Tundra] tiles [in all cities]",
+					"[+1 Culture, +1 Science] from [Desert] tiles [in all cities]",
 					"[+100]% Strength for cities <with a garrison>",
                     "Get the leader title of [Lord [leaderName]]"
                 ]
