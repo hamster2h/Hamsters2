@@ -1151,8 +1151,8 @@
 		"favoredReligion": "Shinto",
 		"uniqueName": "Bushido",
 		"uniques": [
-			"No damage penalty for wounded units <for [non-[Air]] units>",
-			"[+10]% [Production] [in all cities] <after discovering [Steam Power]>",
+			"No damage penalty for wounded units",
+			"[+25]% [Production] [in all cities] <after discovering [Steam Power]>",
 			"[+1 Food] from [Coast] tiles [in all cities]",
 			"[+1 Food] from [Ocean] tiles [in all cities]"
 		],
