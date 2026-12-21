@@ -72,10 +72,10 @@
 		"gold": 2,
 		"culture": 4,
 		"maintenance": 2,
-		"requiredTech": "Construction",
-		"uniques": [
-			"[+25]% Great Person generation [in this city]"
-		]
+		"percentStatBonus": {
+			"culture": 25
+		},
+		"requiredTech": "Construction"
 	},
 	{
 		"name": "Chocolatier",
