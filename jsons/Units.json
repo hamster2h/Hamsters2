@@ -1588,7 +1588,7 @@
 		"uniques": [
 			"Only available <if [GP-Great War] is constructed>",
 			"Only available <after discovering [Flight]>",
-			"[+50]% Strength <vs [Land] units>"
+			"[+50]% Strength <vs [{non-[Anti-Air]} {Land}] units>"
 		],
 		"attackSound": "bombing"
 	},
@@ -1605,7 +1605,7 @@
 		"obsoleteTech": "Computers",
 		"requiredResource": "Oil",
 		"uniques": [
-			"[+100]% Strength <vs [Land] units>"
+			"[+100]% Strength <vs [{non-[Anti-Air]} {Land}] units>"
 		],
 		"attackSound": "bombing"
 	},
@@ -1624,7 +1624,7 @@
 		"obsoleteTech": "Computers",
 		"requiredResource": "Oil",
 		"uniques": [
-			"[+100]% Strength <vs [Land] units>"
+			"[+100]% Strength <vs [{non-[Anti-Air]} {Land}] units>"
 		],
 		"promotions": [
 			"Evasion",
@@ -1647,7 +1647,7 @@
 		"uniques": [
 			"Cyber",
 			"Consumes [1] [Aluminum]",
-			"[+200]% Strength <vs [Land] units>"
+			"[+200]% Strength <vs [{non-[Anti-Air]} {Land}] units>"
 		],
 		"attackSound": "bombing"
 	},
@@ -1664,7 +1664,7 @@
 			"Cyber",
 			"Consumes [1] [Oil] <before discovering [Particle Physics]>",
 			"Consumes [2] [Aluminum]",
-			"[+400]% Strength <vs [Land] units>",
+			"[+400]% Strength <vs [{non-[Anti-Air]} {Land}] units>",
 			"Cannot be carried by [Carrier] units"
 		],
 		"promotions": [
