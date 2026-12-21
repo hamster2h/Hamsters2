@@ -1470,6 +1470,12 @@
 		]
 	},
 	{
+		"name": "Cruiser Guns",
+		"uniques": [
+			"[+25] Strength"
+		]
+	},
+	{
 		"name": "Railguns",
 		"uniques": [
 			"[+7] Range <for [Battleship] units>",
