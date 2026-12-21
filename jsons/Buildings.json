@@ -3788,7 +3788,7 @@
 			"[+25]% Production when constructing [Support] units [in all cities]",
 			"[Gold] cost of purchasing [Support] units [-10]%",
 			"[+33]% Strength <for [Support] units>",
-			//"[+25] Strength <vs [Missile Cruiser] units>",
+			"[+25] Strength <for [Missile Cruiser] units>",
 			"All newly-trained [Missile Cruiser] units [in all cities] receive the [Armor Plating II] promotion",
 			"All newly-trained [Missile Cruiser] units [in all cities] receive the [Armor Plating III] promotion",
 			"All newly-trained [Missile Cruiser] units [in all cities] receive the [L-VLS] promotion",
