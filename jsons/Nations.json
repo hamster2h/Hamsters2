@@ -2030,8 +2030,8 @@
 		"favoredReligion": "Islam",
 		"uniqueName": "Barbary Corsairs",
 		"uniques": [
+			"[+66]% [Gold] [in all cities] <when at war>",
 			"[+25]% Strength <for [All] units> <vs cities> <when attacking>",
-			"[-66]% maintenance costs <for [Water] units>",
 			"When defeating a [{Barbarian} {Water}] unit, earn [25] Gold and recruit it <with [50]% chance>"
 		],
 		"cities": [
