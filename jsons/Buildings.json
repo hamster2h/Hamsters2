@@ -3251,7 +3251,7 @@
 			"[+2 Production] [in all cities]",
 			"Gain a free [Free Iron] [in all cities]",
 			"Only available <starting from the [Industrial era]>",
-			"Consumes [2] [Engineer Perk]",
+			"Consumes [1] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3264,7 +3264,7 @@
 			"[+15]% growth [in all cities]",
 			"[+6 Production] [in all cities]",
 			"Only available <starting from the [Industrial era]>",
-			"Consumes [1] [Engineer Perk]",
+			"Consumes [2] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3291,7 +3291,7 @@
 			"[+2 Production] [in all cities]",
 			"Gain a free [Free Oil] [in all cities]",
 			"Only available <starting from the [Modern era]>",
-			"Consumes [2] [Engineer Perk]",
+			"Consumes [1] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3318,6 +3318,7 @@
 			"[2] free [SSKE Strike] units appear",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [2] [Engineer Perk]",
+			"Consumes [2] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3401,7 +3402,7 @@
 			"[Gold] cost of purchasing [Settler] units [-25]%",
 			"[-25]% Gold cost of acquiring tiles [in all cities]",
 			"Only available <starting from the [Industrial era]>",
-			"Consumes [1] [Merchant Perk]",
+			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3414,7 +3415,7 @@
 			"[+1 Gold, +1 Science] from [Road] tiles [in all cities]",
 			"[+2 Gold, +2 Science] from [Railroad] tiles [in all cities]",
 			"Only available <starting from the [Industrial era]>",
-			"Consumes [2] [Merchant Perk]",
+			"Consumes [1] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		],
 		"greatPersonPoints": {
@@ -3430,7 +3431,7 @@
 			"All newly-trained [{Military} {Water}] units [in all cities] receive the [Heavy Ship] promotion",
 			"[+25]% Production when constructing [{Military} {Water}] units [in all cities]",
 			"Only available <starting from the [Industrial era]>",
-			"Consumes [2] [Merchant Perk]",
+			"Consumes [1] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
