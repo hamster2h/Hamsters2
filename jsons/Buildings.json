@@ -1841,11 +1841,17 @@
 		"culture": 3,
 		"faith": 2,
 		"maintenance": 1,
+		"percentStatBonus": {
+			"gold": 25
+		},
 		"specialistSlots": {
 			"Prophet": 2
 		},
 		"requiredTech": "Philosophy",
-		"requiredBuilding": "Shrine"
+		"requiredBuilding": "Shrine",
+		"uniques": [
+			"Destroyed when the city is captured"
+		]
 	},
 	{
 		"name": "Ziggurat",
