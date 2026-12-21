@@ -3191,14 +3191,13 @@
 		"unitType": "Archery",
 		"movement": 2,
 		"strength": 10,
-		"rangedStrength": 22,
+		"rangedStrength": 24,
 		"range": 3,
-		"cost": 180,
+		"cost": 200,
 		"requiredTech": "Guilds",
 		"upgradesTo": "Gatling Gun",
 		"obsoleteTech": "Industrialization",
 		"uniques": [
-			"[1] additional attacks per turn",
 			"Can move after attacking"
 		],
 		"attackSound": "arrow"
