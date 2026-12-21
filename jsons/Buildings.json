@@ -1045,7 +1045,6 @@
 		"requiredTech": "Spaceflight",
 		"uniques": [
 			"Space",
-			"[+25]% Strength <for [Space] units>",
 			"[+2 Culture] from every specialist [in all cities]",
 			"[+50]% Great Person generation [in all cities]",
 			"[+50]% Great Person generation [in this city]"
@@ -1161,6 +1160,7 @@
 		"requiredResource": "Corporation Slot",
 		"requiredTech": "Satellites",
 		"uniques": [
+			"Space",
 			"Provides [4] [Space Stock]",
 			"[-25]% Food consumption by [Specialists] [in all cities]",
 			"[-25]% Unhappiness from [Specialists] [in all cities]"
