@@ -2800,7 +2800,7 @@
 	{
 		"name": "Defense Complex",
 		"cost": 1250,
-		"cityStrength": 25,
+		"cityStrength": 15,
 		"cityHealth": 200,
 		"maintenance": 20,
 		"requiredTech": "Combined Arms",
@@ -2813,7 +2813,7 @@
 	{
 		"name": "Adaptive Base",
 		"cost": 2240,
-		"cityStrength": 25,
+		"cityStrength": 15,
 		"cityHealth": 50,
 		"maintenance": 8,
 		"uniques": [
@@ -2827,7 +2827,7 @@
 	{
 		"name": "Bomb Shelter",
 		"cost": 400,
-		"cityStrength": 30,
+		"cityStrength": 20,
 		"cityHealth": 120,
 		"maintenance": 1,
 		"requiredTech": "Atomic Theory",
