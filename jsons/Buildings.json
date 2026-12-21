@@ -78,7 +78,7 @@
 		"name": "Chocolatier",
 		"uniqueTo": "Belgium",
 		"gold": 7,
-		"happiness": 2,
+		"happiness": 3,
 		"maintenance": 3,
 		"requiredTech": "Guilds",
 		"uniques": [
