@@ -2505,7 +2505,7 @@
 		"name": "Satrap's Court",
 		"uniqueTo": "Persia",
 		"replaces": "Bank",
-		"gold": 3,
+		"gold": 6,
 		"happiness": 2,
 		"maintenance": 5,
 		"percentStatBonus": {
@@ -2526,7 +2526,7 @@
 		"uniqueTo": "Manchuria",
 		"replaces": "Bank",
 		"cost": 100,
-		"gold": 2,
+		"gold": 6,
 		"maintenance": 3,
 		"percentStatBonus": {
 			"gold": 35
