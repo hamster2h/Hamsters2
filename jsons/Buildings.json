@@ -387,7 +387,7 @@
 			"Must have an owned [Garden of Hesperides] within [6] tiles",
             "Provides [4] [Golden Apple]"
         ],
-    }
+    },
 	{
 		"name": "Time Machine Blueprints",
 		"isNationalWonder": true,
