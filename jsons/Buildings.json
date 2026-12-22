@@ -386,7 +386,7 @@
         "uniques": [
 			"Must have an owned [Garden of Hesperides] within [6] tiles",
             "Provides [4] [Golden Apple]"
-        ],
+        ]
     },
 	{
 		"name": "Time Machine Blueprints",
@@ -1390,7 +1390,7 @@
 		"happiness": -6,
 		"maintenance": 4,
 		"percentStatBonus": {
-			"production": 5,
+			"production": 5
 		},
 		"requiredTech": "Ecology",
 		"uniques": [
@@ -1937,7 +1937,7 @@
 			"Unbuildable",
 			"Only available <when religion is enabled>"
 		]
-	}
+	},
 	{
 		"name": "Monastery",
 		"cost": 0,
@@ -2284,10 +2284,6 @@
 		"uniques": [
 			"Only available <after adopting [Rationalism Complete]>",
 			"[+1 Science] per [2] population [in this city]",
-			//"[+25]% [Science] [in this city] <during the [Modern era]>",
-			//"[+50]% [Science] [in this city] <during the [Atomic era]>",
-			//"[+75]% [Science] [in this city] <during the [Information era]>",
-			//"[+100]% [Science] [in this city] <starting from the [Future era]>",
 			"[+25]% [Production] [in this city] <during the [Modern era]>",
 			"[+50]% [Production] [in this city] <during the [Atomic era]>",
 			"[+75]% [Production] [in this city] <starting from the [Information era]>",
@@ -2458,7 +2454,7 @@
 		"uniques": [
 			"[+2 Gold] from [Gold Ore] tiles [in this city]",
 			"[+2 Gold] from [Silver] tiles [in this city]"
-		],
+		]
 	},
 	{
 		"name": "Market",
@@ -3909,7 +3905,6 @@
 		"name": "Information Warfare",
 		"isNationalWonder": true,
 		"cost": 2835,
-		//"requiredTech": "Artificial Intelligence",
 		"uniques": [
 			"Unbuildable",
 			"Will not be displayed in Civilopedia"
