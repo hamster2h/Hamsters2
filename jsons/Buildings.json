@@ -3531,8 +3531,8 @@
 		"uniques": [
 			"Comment [Future Perk]",
 			"Comment [Enables construction of [Adaptive Bases]]",
-			"[+2 Food, -1 Gold] from every [Coast] [in all coastal cities]",
-			"[+2 Food, -1 Gold] from every [Ocean] [in all coastal cities]",
+			"[+2 Food, -1 Gold] from [Coast] tiles [in all coastal cities]",
+			"[+2 Food, -1 Gold] from [Ocean] tiles [in all coastal cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
