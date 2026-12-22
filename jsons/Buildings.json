@@ -3438,9 +3438,10 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"All newly-trained [{Military} {Water}] units [in all cities] receive the [Heavy Ship] promotion",
-			"[+25]% Production when constructing [{Military} {Water}] units [in all cities]",
+			"[+1 Production, +1 Food, +1 Gold] from [Coast] tiles [in all coastal cities]",
+			"[+1 Production, +1 Food, +1 Gold] from [Ocean] tiles [in all coastal cities]",
 			"Only available <starting from the [Industrial era]>",
-			"Consumes [1] [Merchant Perk]",
+			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3534,8 +3535,8 @@
 		"uniques": [
 			"Comment [Future Perk]",
 			"Comment [Enables construction of [Adaptive Bases]]",
-			"[+2 Food, -1 Gold] from every [Coast]",
-			"[+2 Food, -1 Gold] from every [Ocean]",
+			"[+2 Food, -1 Gold] from every [Coast] [in all coastal cities]",
+			"[+2 Food, -1 Gold] from every [Ocean] [in all coastal cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
