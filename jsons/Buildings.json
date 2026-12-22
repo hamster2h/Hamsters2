@@ -2979,8 +2979,8 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"[+2 Science] from [River] tiles [in all cities]",
-			"[+1 Science] from [Coast] tiles [in all cities]",
-			"[+1 Science] from [Ocean] tiles [in all cities]",
+			"[+1 Science] from [Coast] tiles [in all coastal cities]",
+			"[+1 Science] from [Ocean] tiles [in all coastal cities]",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [1] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
