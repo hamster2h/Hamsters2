@@ -167,6 +167,22 @@
 		]
     },
 	{
+		"name": "Desert Training",
+		"uniques": [
+			"Double movement in [{non-[Flood plains]} {Desert}]",
+			"[+25]% Strength <when fighting in [{non-[Flood plains]} {Desert}] tiles>"
+        ],
+		"unitTypes": [
+			"Sword",
+			"Gunpowder",
+			"Archery",
+			"Ranged Gunpowder",
+			"Siege",
+			"Mounted",
+			"Armored"
+		]
+    },
+	{
 		"name": "Operational Range",
 		"uniques": [
 			"[+2] Range",
