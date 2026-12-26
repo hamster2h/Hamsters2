@@ -261,6 +261,7 @@
             {
                 "name": "Organized Religion",
                 "uniques": [
+					"[+25]% growth [in cities following our religion] <when between [-10] and [-1] [Happiness]>",
                     "[+1 Faith, +1 Happiness, +2 Culture] from every [Shrine]",
                     "[+1 Faith, +1 Happiness, +2 Culture] from every [Temple]"
                 ],
