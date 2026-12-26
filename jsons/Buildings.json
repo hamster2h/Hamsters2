@@ -73,7 +73,7 @@
 		"culture": 4,
 		"maintenance": 2,
 		"percentStatBonus": {
-			"culture": 25
+			"culture": 10
 		},
 		"requiredTech": "Construction"
 	},
