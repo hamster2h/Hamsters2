@@ -44,6 +44,20 @@
 			"Cannot be built on [Fresh Water] tiles"
 		]
 	},
+	{
+		"name": "Dig Lake",
+		"turnsToBuild": 24,
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"techRequired": "Mining",
+		"uniques": [
+			"Can be built outside your borders",
+			"Turn this tile into a [Lake] tile",
+			"Cannot be built on [River] tiles",
+			"Cannot be built on [Coastal] tiles"
+		]
+	},
 	//{
 		//"name": "Terraform Tundra",
 		//"turnsToBuild": 24,
