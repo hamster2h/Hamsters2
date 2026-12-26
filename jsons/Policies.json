@@ -183,7 +183,7 @@
             {
                 "name": "Warrior Code",
                 "uniques": [
-                    "[+15]% Production when constructing [Melee] units [in all cities]",
+                    "[+25]% Production when constructing [Sword] units [in all cities]",
 					"[+50]% Strength for cities <with a garrison> <when defending>",
                     "[+2 Production] from every [General]"
                 ],
