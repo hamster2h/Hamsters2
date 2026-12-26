@@ -184,7 +184,7 @@
 		"uniques": [
 			"[+1 Production] <after discovering [Chemistry]>",
 			"[+1 Production] <after discovering [Industrialization]>",
-			"[+1 Production] for each adjacent [Mountain] <after discovering [Steam Power]>",
+			"[+1 Production] for each adjacent [Mountain] <after discovering [Railroads]>",
 			"[+1 Production, +1 Gold] <within [6] tiles of a [Water Tower]>",
 			"[+1 Production, +1 Gold] <within [6] tiles of a [Water Tower]> <after adopting [Safety Checks]>",
 			"[+1 Production, +1 Gold] <within [6] tiles of a [Water Tower]> <if [Engineering Corporation] is constructed>",
