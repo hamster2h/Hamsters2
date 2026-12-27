@@ -58,18 +58,18 @@
 			"Cannot be built on [Coastal] tiles"
 		]
 	},
-	//{
-		//"name": "Terraform Tundra",
-		//"turnsToBuild": 24,
-		//"terrainsCanBeBuiltOn": [
-			//"Snow"
-		//],
-		//"techRequired": "Genetics",
-		//"uniques": [
-			//"Can be built outside your borders",
-			//"Turn this tile into a [Tundra] tile"
-		//]
-	//},
+	{
+		"name": "Terraform Snow",
+		"turnsToBuild": 24,
+		"terrainsCanBeBuiltOn": [
+			"Snow"
+		],
+		"techRequired": "Genetics",
+		"uniques": [
+			"Can be built outside your borders",
+			"Turn this tile into a [Tundra] tile"
+		]
+	},
 	{
 		"name": "Remove Ice",
 		"terrainsCanBeBuiltOn": [
@@ -347,9 +347,9 @@
 			"Tundra",
 			"Snow"
 		],
-		"food": 2,
-		"gold": 3,
-		"production": 2,
+		"food": 1,
+		"gold": 2,
+		"production": 1,
 		"turnsToBuild": 18,
 		"techRequired": "Urbanization",
 		"uniques": [
@@ -381,8 +381,8 @@
 			"Forest",
 			"Jungle"
 		],
-		"food": 3,
-		"production": 4,
+		"food": 2,
+		"production": 2,
 		"turnsToBuild": 18,
 		"techRequired": "Genetics",
 		"uniques": [
@@ -412,8 +412,8 @@
 			"Coast",
 			"Ocean"
 		],
-		"food": 3,
-		"production": 4,
+		"food": 2,
+		"production": 2,
 		"turnsToBuild": 18,
 		"techRequired": "Terraforming",
 		"uniques": [
@@ -436,7 +436,7 @@
 		],
 		"gold": 1,
 		"culture": 2,
-		"science": 8,
+		"science": 6,
 		"uniques": [
 			"Can only be built to improve a resource",
 			"Removes removable features when built",
@@ -458,7 +458,7 @@
 		"terrainsCanBeBuiltOn": [
 			"Land"
 		],
-		"gold": 10,
+		"gold": 6,
 		"production": 1,
 		"culture": 1,
 		"happiness": 3,
@@ -487,9 +487,9 @@
 		"terrainsCanBeBuiltOn": [
 			"Land"
 		],
-		"culture": 8,
-		"gold": 2,
-		"happiness": 2,
+		"culture": 4,
+		"gold": 1,
+		"happiness": 1,
 		"uniques": [
 			"Cannot be built on [Mountain] tiles",
 			"Removes removable features when built",
@@ -522,7 +522,7 @@
 		"terrainsCanBeBuiltOn": [
 			"Land"
 		],
-		"gold": 5,
+		"gold": 4,
 		"production": 3,
 		"uniques": [
 			"[+4 Happiness, +2 Gold] <in [Luxury resource] tiles>",
@@ -578,8 +578,8 @@
 		"food": 1,
 		"gold": 1,
 		"uniques": [
-			"[+4 Food, +4 Gold] <in [Strategic resource] tiles>",
-			"[+4 Food, +4 Gold] <in [Bonus resource] tiles>",
+			"[+3 Food, +3 Gold] <in [Strategic resource] tiles>",
+			"[+3 Food, +3 Gold] <in [Bonus resource] tiles>",
 			"Cannot be built on [Mountain] tiles",
 			"Removes removable features when built",
 			"[+1 Food, +1 Gold] <within [6] tiles of a [Water Tower]>",
@@ -872,7 +872,7 @@
 		],
 		"culture": 2,
 		"happiness": 1,
-		"turnsToBuild": 8,
+		"turnsToBuild": 10,
 		"uniques": [
 			"Can only be built on [Coastal] tiles",
 			"Cannot be built on [Mountain] tiles",
@@ -899,7 +899,7 @@
 			"Hill"
 		],
 		"food": 3,
-		"turnsToBuild": 6,
+		"turnsToBuild": 8,
 		"uniques": [
 			"Cannot be built on [Bonus resource] tiles",
 			"[+1 Food] for each adjacent [Mountain]",
