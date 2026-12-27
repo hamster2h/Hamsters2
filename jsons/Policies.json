@@ -68,7 +68,7 @@
             {
                 "name": "Tradition Complete",
                 "uniques": [
-					"[+25]% [Culture] [in all cities]",
+					"[+15]% [Culture] [in all cities]",
 					"[+1 Food, +1 Science] from [Snow] tiles [in all cities]",
 					"[+1 Production, +1 Science] from [Tundra] tiles [in all cities]",
 					"[+1 Culture, +1 Science] from [Desert] tiles [in all cities]",
@@ -396,7 +396,7 @@
             {
                 "name": "Patronage Complete",
                 "uniques": [
-					"[+25]% [Culture] [in all cities]",
+					"[+15]% [Culture] [in all cities]",
 					"[+1 Culture] from every [Improvement]",
 					"[+1 Gold] from all [Culture] buildings",
                     "Get the leader title of [[leaderName] the Enlightened]"
