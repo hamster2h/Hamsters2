@@ -2067,7 +2067,7 @@
 		"requiredTech": "Refrigeration",
 		"uniques": [
 			"Consumes [2] [Power]",
-			"[+1 Happiness] per [8] population [in this city]"
+			"[+1 Happiness] per [10] population [in this city]"
 		]
 	},
 	{
@@ -2078,7 +2078,7 @@
 		"requiredTech": "Artificial Intelligence",
 		"uniques": [
 			"Consumes [4] [Power]",
-			"[+1 Happiness] per [8] population [in this city]",
+			"[+1 Happiness] per [10] population [in this city]",
 			"Unsellable"
 		]
 	},
