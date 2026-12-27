@@ -1488,7 +1488,7 @@
 	{
 		"name": "Cruiser Guns",
 		"uniques": [
-			"[+20] Strength"
+			"[+20] Strength <vs [non-[Air]] units>"
 		]
 	},
 	{
