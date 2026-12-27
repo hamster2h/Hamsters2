@@ -786,7 +786,7 @@
 		},
 		"requiredTech": "Acoustics",
 		"uniques": [
-			"[+25]% [Culture] [in all cities]"
+			"[+15]% [Culture] [in all cities]"
 		],
 		"quote": "'I live and love in God's peculiar light.' - Michelangelo Buonarroti"
 	},
@@ -850,7 +850,7 @@
 		"isWonder": true,
 		"culture": 2,
 		"percentStatBonus": {
-			"culture": 25
+			"culture": 15
 		},
 		"greatPersonPoints": {
 			"Great Artist": 2
@@ -936,8 +936,8 @@
 		"isWonder": true,
 		"culture": 2,
 		"percentStatBonus": {
-			"science": 50,
-			"culture": 25
+			"science": 25,
+			"culture": 10
 		},
 		"greatPersonPoints": {
 			"Great Engineer": 2
@@ -955,8 +955,8 @@
 		"isWonder": true,
 		"culture": 2,
 		"percentStatBonus": {
-			"culture": 50,
-			"gold": 25
+			"culture": 25,
+			"gold": 10
 		},
 		"greatPersonPoints": {
 			"Great Artist": 2
