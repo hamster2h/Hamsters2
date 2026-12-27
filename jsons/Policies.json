@@ -791,7 +791,7 @@
                 "requires": ["Planned Economy"],
                 "uniques": [
 					"[-10]% maintenance cost for [all] buildings [in all cities]",
-					"[+1 Production] per [2] population [in all cities]",
+					"[+1 Production] per [4] population [in all cities]",
 					"[+25]% Production when constructing [Military] units [in all cities]"
                 ],
                 "row": 2,
@@ -907,7 +907,7 @@
 				"name": "Digitalization Complete",
 				"uniques": [
 					"Empire enters golden age",
-					"[+1 Science, +1 Production] per [2] population [in all cities]",
+					"[+1 Science, +1 Production] per [4] population [in all cities]",
 					"[+1 Production, +2 Science] from every [Engineer]",
 					"[+2 Science] from every [Merchant]"
 				]
