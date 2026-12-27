@@ -522,8 +522,8 @@
 		"terrainsCanBeBuiltOn": [
 			"Land"
 		],
-		"gold": 3,
-		"production": 4,
+		"gold": 4,
+		"production": 3,
 		"uniques": [
 			"[+4 Happiness, +2 Gold] <in [Luxury resource] tiles>",
 			"Cannot be built on [Mountain] tiles",
