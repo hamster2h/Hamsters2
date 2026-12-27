@@ -2409,7 +2409,7 @@
 		"culture": 3,
 		"maintenance": 3,
 		"percentStatBonus": {
-			"culture": 25
+			"culture": 15
 		},
 		"requiredTech": "Radio",
 		"uniques": [
