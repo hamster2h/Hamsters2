@@ -1177,7 +1177,7 @@
 					"uniques": [
 						"[+25]% [Production] [in all cities]",
 						"[+10]% Strength <for [All] units>",
-						"[+100]% Yield from every [Improvement]"
+						"[+50]% Yield from every [Improvement]"
 					],
 					"requires": [
 						"Automatic Targeting",
