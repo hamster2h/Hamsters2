@@ -2157,7 +2157,7 @@
 		"uniqueTo": "Assyria",
 		"replaces": "Library",
 		"culture": 2,
-		"maintenance": 3,
+		"maintenance": 4,
 		"requiredTech": "Writing",
 		"uniques": [
 			"[+1 Science] per [1] population [in this city]",
@@ -2226,7 +2226,7 @@
 	},
 	{
 		"name": "Public School",
-		"maintenance": 5,
+		"maintenance": 6,
 		"requiredTech": "Scientific Theory",
 		"requiredBuilding": "Library",
 		"uniques": [
@@ -2236,7 +2236,7 @@
 	{
 		"name": "Research Lab",
 		"science": 4,
-		"maintenance": 10,
+		"maintenance": 12,
 		"percentStatBonus": {
 			"science": 25
 		},
@@ -2426,7 +2426,7 @@
 			"Artist": 1
 		},
 		"percentStatBonus": {
-			"culture": 10
+			"culture": 5
 		},
 		"requiredTech": "Globalization",
 		"requiredBuilding": "Broadcast Tower",
@@ -2461,7 +2461,7 @@
 		"gold": 4,
 		"maintenance": 2,
 		"percentStatBonus": {
-			"gold": 25
+			"gold": 15
 		},
 		"specialistSlots": {
 			"Merchant": 1
@@ -2475,7 +2475,7 @@
 		"gold": 5,
 		"maintenance": 2,
 		"percentStatBonus": {
-			"gold": 25
+			"gold": 15
 		},
 		"specialistSlots": {
 			"Merchant": 1
@@ -2492,7 +2492,7 @@
 		"gold": 6,
 		"maintenance": 4,
 		"percentStatBonus": {
-			"gold": 25
+			"gold": 20
 		},
 		"specialistSlots": {
 			"Merchant": 2
@@ -2511,7 +2511,7 @@
 		"happiness": 2,
 		"maintenance": 5,
 		"percentStatBonus": {
-			"gold": 25
+			"gold": 20
 		},
 		"specialistSlots": {
 			"Merchant": 2
@@ -2531,7 +2531,7 @@
 		"gold": 5,
 		"maintenance": 3,
 		"percentStatBonus": {
-			"gold": 35
+			"gold": 30
 		},
 		"specialistSlots": {
 			"Merchant": 2
@@ -2550,7 +2550,7 @@
         "gold": 7,
 		"maintenance": 4,
         "percentStatBonus": {
-			"gold": 25
+			"gold": 20
 		},
         "specialistSlots": {
 			"Merchant": 2
@@ -2885,7 +2885,7 @@
 	},
 	{
 		"name": "Space Station",
-		"maintenance": 12,
+		"maintenance": 20,
 		"percentStatBonus": {
 			"culture": 10,
 			"science": 10,
@@ -2904,7 +2904,7 @@
 	},
 	{
 		"name": "Space Colony",
-		"maintenance": 16,
+		"maintenance": 30,
 		"percentStatBonus": {
 			"culture": 20,
 			"science": 20,
@@ -2993,7 +2993,7 @@
 		"uniques": [
 			"Comment [Modern Perk]",
 			"[+1 Gold] from [Strategic resource] tiles [in all cities]",
-			"[+2 Gold, +6 Science] from each Trade Route",
+			"[+1 Gold, +3 Science] from each Trade Route",
 			"[+2 Science] from [Supply Route] tiles [in all cities]",
 			"Only available <starting from the [Modern era]>",
 			"Consumes [1] [Scientist Perk]",
@@ -3007,7 +3007,7 @@
 		"uniques": [
 			"Comment [Modern Perk]",
 			"[+1 Production] from [Luxury resource] tiles [in all cities]",
-			"[+3 Production, +3 Science, +1 Gold] from [Industry] tiles [in all cities]",
+			"[+2 Production, +2 Science, +1 Gold] from [Industry] tiles [in all cities]",
 			"Only available <starting from the [Modern era]>",
 			"Consumes [1] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3093,7 +3093,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Beyond the Future Perk]",
-			"[+25]% [Gold] from every [Energy Reactor]",
+			"[+15]% [Gold] from every [Energy Reactor]",
 			"Only available <starting from the [Beyond the Future]>",
 			"Consumes [2] [Scientist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3108,7 +3108,7 @@
 			"[+25]% Production when constructing [Archaeologist] units [in all cities]",
 			"[Gold] cost of purchasing [Archaeologist] units [-10]%",
 			"[+1 Culture] from every [Wonder]",
-			"[+4 Culture] from every [Museum]",
+			"[+2 Culture] from every [Museum]",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [1] [Artist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3162,7 +3162,7 @@
 		"uniques": [
 			"Comment [Atomic Perk]",
 			"Comment [Enables construction of International Pass]",
-			"[+100]% Yield from every [Concert Venue]",
+			"[+50]% Yield from every [Concert Venue]",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [2] [Artist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3174,9 +3174,9 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Atomic Perk]",
-			"[+25]% [Culture] <in cities with a [Stadium]> <when not at war>",
+			"[+10]% [Culture] <in cities with a [Stadium]> <when not at war>",
 			"Only available <starting from the [Atomic era]>",
-			"Consumes [2] [Artist Perk]",
+			"Consumes [1] [Artist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
 		]
 	},
@@ -3186,7 +3186,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Information Perk]",
-			"[+10 Culture] from all [Foreign Center] buildings",
+			"[+4 Culture] from all [Foreign Center] buildings",
 			"[+5]% [Culture] from every [Public School]",
 			"Only available <starting from the [Information era]>",
 			"Consumes [1] [Artist Perk]",
@@ -3199,8 +3199,8 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Information Perk]",
-			"[+1 Happiness, +2 Gold, +2 Culture] from [Concert Venue] tiles [in all cities]",
-			"[+2 Faith, +1 Happiness] from all [Culture] buildings",
+			"[+1 Happiness, +1 Gold, +1 Culture] from [Concert Venue] tiles [in all cities]",
+			"[+1 Faith, +1 Gold] from all [Culture] buildings",
 			"[10]% of excess happiness converted to [Culture]",
 			"Only available <starting from the [Information era]>",
 			"Consumes [2] [Artist Perk]",
@@ -3214,7 +3214,7 @@
 		"uniques": [
 			"Comment [Future Perk]",
 			"[+2 Culture, +2 Faith] from every [Wonder]",
-			"[+1 Culture] per [2] population [in all cities]",
+			"[+1 Culture] per [4] population [in all cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Artist Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3267,7 +3267,7 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"[+15]% growth [in all cities]",
-			"[+6 Production] [in all cities]",
+			"[+4 Production] [in all cities]",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [2] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3362,8 +3362,8 @@
 		"uniques": [
 			"Comment [Future Perk]",
 			"Comment [Enables construction of [Bio Facilities]]",
-			"[+25]% [Food] [in all cities]",
-			"[+10]% [Gold] [in all cities]",
+			"[+15]% [Food] [in all cities]",
+			"[+5]% [Gold] [in all cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3376,8 +3376,8 @@
 		"uniques": [
 			"Comment [Future Perk]",
 			"Comment [Enables construction of [Composite Factories]]",
-			"[+25]% [Production] [in all cities]",
-			"[+10]% [Gold] [in all cities]",
+			"[+15]% [Production] [in all cities]",
+			"[+5]% [Gold] [in all cities]",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Engineer Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3402,8 +3402,8 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"[+50]% growth [in all cities] <in cities with less than [12] [Population]>",
-			"[+15 Production, +4 Happiness] [in all cities] <in cities with less than [12] [Population]>",
-			"[+6 Production, +1 Happiness] [in all cities]",
+			"[+8 Production, +2 Happiness] [in all cities] <in cities with less than [12] [Population]>",
+			"[+3 Production, +1 Happiness] [in all cities]",
 			"[Gold] cost of purchasing [Settler] units [-25]%",
 			"[-25]% Gold cost of acquiring tiles [in all cities]",
 			"Only available <starting from the [Industrial era]>",
@@ -3447,8 +3447,8 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Modern Perk]",
-			"[+4 Production, +1 Science] from every [Industrial Complex]",
-			"[+2 Production, +2 Gold, +4 Science] from every [Industry]",
+			"[+2 Production, +1 Science] from every [Industrial Complex]",
+			"[+1 Production, +1 Gold, +2 Science] from every [Industry]",
 			"[Gold] cost of purchasing [Military] units [-10]%",
 			"Gain [40] Influence with a [Military] gift to a City-State",
 			"Only available <starting from the [Modern era]>",
@@ -3518,7 +3518,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Information Perk]",
-			"[+1 Gold, +2 Culture] per [2] population [in all cities]",
+			"[+1 Gold, +2 Culture] per [4] population [in all cities]",
 			"Only available <starting from the [Information era]>",
 			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3544,8 +3544,8 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Future Perk]",
-			"[+10 Gold] [in all cities]",
-			"[+25 Gold] [in all cities] <during a Golden Age>",
+			"[+5 Gold] [in all cities]",
+			"[+15 Gold] [in all cities] <during a Golden Age>",
 			"Production to [Gold] conversion in cities changed by [+25]%",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Merchant Perk]",
@@ -3559,7 +3559,7 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"[+25]% [Faith] from City-States",
-			"[+4 Faith, +2 Science] from every [Hospital]",
+			"[+2 Faith, +1 Science] from every [Hospital]",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [1] [Prophet Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3571,7 +3571,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Industrial Perk]",
-			"[+4 Faith, +2 Culture] from all [Faith] buildings",
+			"[+2 Faith, +1 Culture] from all [Faith] buildings",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [2] [Prophet Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3597,7 +3597,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Modern Perk]",
-			"[+15]% Strength <for [All] units> <when defending>",
+			"[+10]% Strength <for [All] units> <when defending>",
 			"May buy [{Military} {Land}] units with [Faith] for [2] times their normal Production cost <during the [Modern era]>",
 			"Only available <starting from the [Modern era]>",
 			"Consumes [2] [Prophet Perk]",
@@ -3675,7 +3675,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Future Perk]",
-			"[+25]% Strength <for [All] units> <when fighting in [Foreign Land] tiles>",
+			"[+15]% Strength <for [All] units> <when fighting in [Foreign Land] tiles>",
 			"Only available <starting from the [Future era]>",
 			"Consumes [2] [Prophet Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3691,7 +3691,7 @@
 			"[+100]% Production when constructing [Great War Infantry] units [in all cities]",
 			"[+100]% Production when constructing [Infantry] units [in all cities]",
 			"[+2 Production] from every [General]",
-			"[+8 Gold] from [Citadel] tiles [in all cities]",
+			"[+4 Gold] from [Citadel] tiles [in all cities]",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [1] [General Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3704,7 +3704,7 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"[-25]% Gold cost of upgrading <for [Military] units>",
-			"[+8 Science, +8 Production] from [Citadel] tiles [in all cities]",
+			"[+4 Science, +4 Production] from [Citadel] tiles [in all cities]",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [1] [General Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3716,7 +3716,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Industrial Perk]",
-			"[+25]% Strength <for [All] units>",
+			"[+15]% Strength <for [All] units>",
 			"[+10]% Strength <for [All] units> <vs cities>",
 			"Only available <starting from the [Industrial era]>",
 			"Consumes [1] [General Perk]",
@@ -3731,7 +3731,7 @@
 			"Comment [Modern Perk]",
 			"Comment [Enables construction of Great War Infantry and Great War Bombers]",
 			"[+1 Production, +1 Science] from every [General]",
-			"[+25]% Strength <for [All] units>",
+			"[+15]% Strength <for [All] units>",
 			"[+100]% Strength for cities",
 			"Only available <starting from the [Modern era]>",
 			"Consumes [1] [General Perk]",
@@ -3756,8 +3756,8 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Atomic Perk]",
-			"[+25]% Strength <for [{Military} {Water}] units>",
-			"[+25]% Production when constructing [{Military} {Water}] units [in all cities]",
+			"[+15]% Strength <for [{Military} {Water}] units>",
+			"[+10]% Production when constructing [{Military} {Water}] units [in all cities]",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [1] [General Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3769,8 +3769,8 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Atomic Perk]",
-			"[+25]% Strength <for [{Military} {Air}] units>",
-			"[+25]% Production when constructing [{Military} {Air}] units [in all cities]",
+			"[+15]% Strength <for [{Military} {Air}] units>",
+			"[+10]% Production when constructing [{Military} {Air}] units [in all cities]",
 			"Only available <starting from the [Atomic era]>",
 			"Consumes [1] [General Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
@@ -3800,7 +3800,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Information Perk]",
-			"Provides [4] [Aluminum]",
+			"Provides [2] [Aluminum]",
 			"All newly-trained [Future Soldier] units [in all cities] receive the [Stealth] promotion",
 			"All newly-trained [Spectre] units [in all cities] receive the [Stealth] promotion",
 			"All newly-trained [Ghost] units [in all cities] receive the [Stealth] promotion",
