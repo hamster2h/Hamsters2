@@ -1248,7 +1248,7 @@
 	},
 	{
 		"name": "Workshop",
-		"production": 4,
+		"production": 2,
 		"maintenance": 2,
 		"specialistSlots": {
 			"Engineer": 1
@@ -1372,8 +1372,8 @@
 	{
         "name": "Manufacturing Plant",
         "cost": 500,
-        "production": 4,
-        "gold": 4,
+        "production": 2,
+        "gold": 2,
         "maintenance": 4,
         "percentStatBonus": {
 			"production": 20
@@ -1400,10 +1400,10 @@
 	},
 	{
 		"name": "Nano-Factory",
-		"production": 15,
-		"maintenance": 8,
+		"production": 7,
+		"maintenance": 4,
 		"percentStatBonus": {
-			"production": 25
+			"production": 15
 		},
 		"requiredTech": "Nanotechnology",
 		"requiredBuilding": "Factory",
@@ -1415,8 +1415,8 @@
 	{
 		"name": "Spaceship Factory",
 		"cost": 8000,
-		"production": 8,
-		"gold": 12,
+		"production": 4,
+		"gold": 6,
 		"maintenance": 20,
 		"specialistSlots": {
 			"Spacefarer": 2
