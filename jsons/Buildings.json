@@ -3518,7 +3518,7 @@
 		"cost": 1,
 		"uniques": [
 			"Comment [Information Perk]",
-			"[+1 Gold, +2 Culture] per [4] population [in all cities]",
+			"[+1 Gold, +2 Culture] per [6] population [in all cities]",
 			"Only available <starting from the [Information era]>",
 			"Consumes [2] [Merchant Perk]",
 			"[-2 Culture] [in this city] <after adopting [Constitution]>"
