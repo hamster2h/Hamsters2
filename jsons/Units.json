@@ -215,7 +215,6 @@
 		"strength": 8,
 		"cost": 20,
 		"upgradesTo": "Recon",
-		"obsoleteTech": "Rifling",
 		"uniques": [
 			"Ignores Zone of Control",
 			"Gain [20] [Gold] <upon discovering a [Ancient ruins] tile>",
