@@ -3402,8 +3402,8 @@
 		"uniques": [
 			"Comment [Industrial Perk]",
 			"[+50]% growth [in all cities] <in cities with less than [12] [Population]>",
-			"[+8 Production, +2 Happiness] [in all cities] <in cities with less than [12] [Population]>",
-			"[+3 Production, +1 Happiness] [in all cities]",
+			"[+12 Production, +2 Happiness] [in all cities] <in cities with less than [12] [Population]>",
+			"[+4 Production, +1 Happiness] [in all cities]",
 			"[Gold] cost of purchasing [Settler] units [-25]%",
 			"[-25]% Gold cost of acquiring tiles [in all cities]",
 			"Only available <starting from the [Industrial era]>",
