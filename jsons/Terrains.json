@@ -156,8 +156,8 @@
 	{
 		"name": "Mountain",
 		"type": "Land",
-		"food": 1,
-		"production": 2,
+		"food": 2,
+		"production": 4,
 		"movementCost": 3,
 		"impassable": true,
 		"defenceBonus": 0.5,
